@@ -170,6 +170,14 @@
     "photo": "Grafika wpisu",
     "items": [
       {
+        "category": "News",
+        "date": "28 listopada 2026",
+        "title": "Karta pobytu — nowe możliwości przyspieszenia sprawy",
+        "excerpt": "Nasza kancelaria monitoruje sprawy o pobyt czasowy i pracę oraz podejmuje interwencje. Liczne wydane karty pobytu potwierdzają efekty tych działań.",
+        "href": "/blog/karta-pobytu-przyspieszenie.html",
+        "image": "/og-image.png"
+      },
+      {
         "category": "Rynek pracy",
         "date": "13 lis 2026",
         "title": "Twojego zawodu nie ma już na liście deficytowych. Co z zezwoleniem na pracę?",
