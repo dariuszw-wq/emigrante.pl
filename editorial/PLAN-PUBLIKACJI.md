@@ -4,9 +4,10 @@
 
 - Dodano: 3 grudnia 2026 na polecenie użytkownika.
 - Termin zadania przygotowania i publikacji: **3 grudnia 2026, godz. 09:00, Europe/Warsaw**.
-- Status: **PRZYGOTOWANE DO WDROŻENIA — NIEOPUBLIKOWANE**.
+- Status: **OPUBLIKOWANE**.
+- Publikacja potwierdzona: **3 grudnia 2026, 09:07 Europe/Warsaw**. Workflow `47063495724` zakończył build i deploy sukcesem; wdrożony commit `acb9492`. Artykuł, grafika oraz sitemap odpowiadają HTTP 200; adres obecny w sitemap i w publicznym pakiecie strony głównej.
 - 3 grudnia 2026: przygotowano własny artykuł, grafikę, metadane, sitemap i karty w pięciu słownikach (artykuł po polsku). Build i lokalna kontrola SEO zakończone poprawnie.
-- Adres docelowy: https://emigrante.pl/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html
+- Adres publikacji: https://emigrante.pl/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html
 - Automatyzacja Codex: `emigrante-pl-publikacja-artyku-u-o-kontroli-pip`, jednorazowa.
 - Dobór terminu: brak aktywnego harmonogramu publikacji emigrante.pl w automatyzacjach Codex; najbliższy termin przyjęto na dziś o 09:00. Nie przywracano dawnych automatów.
 - Tytuł roboczy: „Kontrola PIP w agencji zatrudniającej cudzoziemców — dokumenty, współpraca i granice odpowiedzialności”.
