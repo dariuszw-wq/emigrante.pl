@@ -60,6 +60,22 @@
     "more": "Learn more →",
     "items": [
       {
+        "category": "Labour inspections",
+        "date": "3 December 2026",
+        "title": "PIP inspections at agencies employing foreigners",
+        "excerpt": "Documents, staff cover and cooperation with inspectors. Practical guide in Polish.",
+        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
+        "image": "/blog/kontrola-pip-agencja.png"
+      },
+      {
+        "category": "Labour inspections",
+        "date": "3 December 2026",
+        "title": "PIP inspections at agencies employing foreigners",
+        "excerpt": "Documents, staff cover and cooperation with inspectors. Practical guide in Polish.",
+        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
+        "image": "/blog/kontrola-pip-agencja.png"
+      },
+      {
         "title": "Recruitment",
         "text": "Candidates from Ukraine, Georgia, Asia and South America, verified for qualifications and residence status."
       },

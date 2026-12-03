@@ -60,6 +60,22 @@
     "more": "Dowiedz się więcej →",
     "items": [
       {
+        "category": "Kontrola PIP",
+        "date": "3 grudnia 2026",
+        "title": "Kontrola PIP w agencji zatrudniającej cudzoziemców",
+        "excerpt": "Dokumenty, zastępstwo i współpraca z inspektorem. Jak przygotować agencję i korzystać z praw kontrolowanego.",
+        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
+        "image": "/blog/kontrola-pip-agencja.png"
+      },
+      {
+        "category": "Kontrola PIP",
+        "date": "3 grudnia 2026",
+        "title": "Kontrola PIP w agencji zatrudniającej cudzoziemców",
+        "excerpt": "Dokumenty, zastępstwo i współpraca z inspektorem. Jak przygotować agencję i korzystać z praw kontrolowanego.",
+        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
+        "image": "/blog/kontrola-pip-agencja.png"
+      },
+      {
         "title": "Rekrutacja pracowników",
         "text": "Kandydaci z Ukrainy, Gruzji, Azji i Ameryki Południowej, sprawdzeni pod kątem kwalifikacji i tytułu pobytowego."
       },

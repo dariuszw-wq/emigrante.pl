@@ -60,6 +60,22 @@
     "more": "Saber más →",
     "items": [
       {
+        "category": "Inspección laboral",
+        "date": "3 de diciembre de 2026",
+        "title": "Inspección PIP en agencias que emplean a extranjeros",
+        "excerpt": "Documentación, sustituciones y colaboración con la inspección. Guía en polaco.",
+        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
+        "image": "/blog/kontrola-pip-agencja.png"
+      },
+      {
+        "category": "Inspección laboral",
+        "date": "3 de diciembre de 2026",
+        "title": "Inspección PIP en agencias que emplean a extranjeros",
+        "excerpt": "Documentación, sustituciones y colaboración con la inspección. Guía en polaco.",
+        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
+        "image": "/blog/kontrola-pip-agencja.png"
+      },
+      {
         "title": "Selección de personal",
         "text": "Candidatos de Ucrania, Georgia, Asia y América del Sur, verificados en cualificación y situación de residencia."
       },
