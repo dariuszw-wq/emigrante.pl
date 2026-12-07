@@ -5,8 +5,11 @@
 --  Jak uruchomić: Supabase → SQL Editor → wklej całość → Run.
 --  Skrypt można uruchomić ponownie; używa IF NOT EXISTS / CREATE OR REPLACE.
 --
---  UWAGA — administrator danych osobowych nie jest jeszcze ustalony.
---  Dopóki nie zostanie wskazany w regulaminie i polityce prywatności,
+--  Serwis prowadzi Yondalabs sp. z o.o., Aleje Jerozolimskie 109,
+--  02-011 Warszawa, NIP 9512621721 (od 7.12.2026). Ten sam podmiot jest
+--  administratorem danych zbieranych przez serwis.
+--
+--  UWAGA — regulamin i polityka prywatności wciąż nie powstały, więc
 --  nie uruchamiamy rejestracji dla prawdziwych użytkowników.
 -- =====================================================================
 

@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Dialog } from "@/components/ui/dialog";
 import { Kroki, Pole, Tekst, Zgoda } from "@/components/ui/form";
 import { useAuth } from "@/lib/auth";
+import { OPERATOR } from "@/data/contact";
 import { wyslijZdjecie, zlozOferte } from "@/data/offers";
 import type { NowaOferta } from "@/data/types";
 import { OfferForm, PUSTA_OFERTA, sprawdzOferte, type Bledy } from "./OfferForm";
@@ -223,9 +224,11 @@ export function EmployerFlow({ otwarte, zamknij }: { otwarte: boolean; zamknij: 
             </ol>
 
             <p className="rounded-[14px] border-[1.5px] border-dashed border-navy/25 p-4 text-[13px]">
-              <strong className="font-bold text-ink">Do uzupełnienia przed uruchomieniem:</strong> administrator danych
-              osobowych, pełna treść regulaminu i polityki prywatności oraz informacja o przetwarzaniu danych (art. 13
-              RODO). Dopóki ich nie ma, przepływ działa tylko jako wersja robocza.
+              Serwis prowadzi <strong className="font-bold text-ink">{OPERATOR.nazwa}</strong>, {OPERATOR.adres}, NIP{" "}
+              {OPERATOR.nip} — ten sam podmiot jest administratorem Twoich danych osobowych.{" "}
+              <strong className="font-bold text-ink">Do uzupełnienia przed uruchomieniem:</strong> pełna treść
+              regulaminu i polityki prywatności oraz informacja o przetwarzaniu danych (art. 13 RODO). Dopóki ich nie
+              ma, przepływ działa tylko jako wersja robocza.
             </p>
           </div>
 

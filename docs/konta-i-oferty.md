@@ -75,8 +75,9 @@ Dzięki temu cały przepływ można wyklikać i ocenić, zanim powstanie zaplecz
 
 To nie są drobiazgi techniczne, tylko warunki, bez których nie wolno zbierać danych.
 
-- [ ] **Administrator danych osobowych** — kto nim jest: kancelaria, spółka, osoba fizyczna.
-      Bez tego nie da się napisać ani polityki prywatności, ani klauzuli informacyjnej.
+- [x] **Administrator danych osobowych** — ustalony 7.12.2026: **Yondalabs sp. z o.o.**,
+      Aleje Jerozolimskie 109, 02-011 Warszawa, NIP 9512621721. Ten sam podmiot prowadzi serwis.
+      Dane w kodzie: stała `OPERATOR` w `src/data/contact.ts` — nie powielaj ich w innych plikach.
 - [ ] **Regulamin serwisu** — pełna treść. Siedem punktów w kreatorze to szkic do rozwinięcia.
 - [ ] **Polityka prywatności** i **klauzula informacyjna z art. 13 RODO** — co zbieramy,
       po co, jak długo trzymamy, komu udostępniamy, jakie prawa ma użytkownik.
