@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { LANGS } from "@/i18n";
-import { CONTACT } from "@/data/contact";
+import { CONTACT, OPERATOR } from "@/data/contact";
 
 const CANDIDATE_HREFS = ["#oferty", "#legalizacja", "#blog", "#zgloszenie"];
 const EMPLOYER_HREFS = ["#uslugi", "#kalkulator", "#realizacje", "#zgloszenie"];
@@ -18,6 +18,13 @@ export function Footer() {
             emigrante<span className="text-lime">.pl</span>
           </div>
           <p className="text-[14px] leading-[1.6] opacity-75 mt-[14px] max-w-[32ch]">{t("footer.about")}</p>
+          <p className="text-[13px] leading-[1.6] opacity-60 mt-3 max-w-[32ch]">
+            {OPERATOR.nazwa}
+            <br />
+            {OPERATOR.adres}
+            <br />
+            NIP {OPERATOR.nip}
+          </p>
         </div>
         <div>
           <div className="font-bold text-[13px] tracking-[0.08em] uppercase opacity-60">{t("footer.candidate")}</div>
@@ -40,7 +47,7 @@ export function Footer() {
           <div className="grid gap-[10px] mt-4 text-[15px] opacity-90">
             <a href={`tel:${CONTACT.phoneRaw}`} className="hover:text-lime">{CONTACT.phone}</a>
             <a href={`mailto:${CONTACT.email}`} className="hover:text-lime">{CONTACT.email}</a>
-            <span>{t("footer.address")}</span>
+            <span>{OPERATOR.adres}</span>
           </div>
         </div>
       </div>

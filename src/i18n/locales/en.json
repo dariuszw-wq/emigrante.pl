@@ -60,22 +60,6 @@
     "more": "Learn more →",
     "items": [
       {
-        "category": "Labour inspections",
-        "date": "3 December 2026",
-        "title": "PIP inspections at agencies employing foreigners",
-        "excerpt": "Documents, staff cover and cooperation with inspectors. Practical guide in Polish.",
-        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
-        "image": "/blog/kontrola-pip-agencja.png"
-      },
-      {
-        "category": "Labour inspections",
-        "date": "3 December 2026",
-        "title": "PIP inspections at agencies employing foreigners",
-        "excerpt": "Documents, staff cover and cooperation with inspectors. Practical guide in Polish.",
-        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
-        "image": "/blog/kontrola-pip-agencja.png"
-      },
-      {
         "title": "Recruitment",
         "text": "Candidates from Ukraine, Georgia, Asia and South America, verified for qualifications and residence status."
       },
@@ -186,6 +170,14 @@
     "photo": "Post image",
     "items": [
       {
+        "category": "Inspections",
+        "date": "3 Dec 2026",
+        "title": "PIP inspections at agencies employing foreigners",
+        "excerpt": "Foreign workers' documents, who stands in during an inspection, liability and objections to the report. A guide for employers and agencies.",
+        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
+        "image": "/blog/kontrola-pip-agencja.png"
+      },
+      {
         "category": "Labour market",
         "date": "13 Nov 2026",
         "title": "Your occupation is off the shortage list. What about your work permit?",
@@ -200,20 +192,12 @@
         "excerpt": "Full rate table: PLN 440 for a work-and-residence permit, 640 for permanent residence, 100 for the card itself. Who pays nothing and when a power of attorney is free.",
         "href": "/blog/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.html",
         "image": "/blog/og-oplata-skarbowa-cudzoziemcy.png"
-      },
-      {
-        "category": "ZUS and contributions",
-        "date": "11 Nov 2026",
-        "title": "Voluntary sickness insurance 2027: what a foreigner gets from ZUS",
-        "excerpt": "Contributions from PLN 36.38, a 90-day waiting period and the link to the 800+ child benefit. Article in Polish.",
-        "href": "/blog/dobrowolne-chorobowe-2027-cudzoziemiec-zus.html",
-        "image": "/blog/dobrowolne-chorobowe-zus-okienko.webp"
       }
     ],
     "read": "Read the article"
   },
   "footer": {
-    "about": "Employment and residence-legalisation agency. KRAZ certificate no. 00000.",
+    "about": "Employment and residence-legalisation agency for foreign nationals.",
     "candidate": "For candidates",
     "candidate_links": [
       "Job offers",
@@ -229,7 +213,6 @@
       "Submit a staffing request"
     ],
     "contact": "Contact",
-    "address": "ul. Przykładowa 1, Warsaw",
     "privacy": "Privacy policy",
     "terms": "Terms",
     "copyright": "© {{year}} emigrante.pl"

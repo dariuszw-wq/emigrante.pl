@@ -60,22 +60,6 @@
     "more": "Dowiedz się więcej →",
     "items": [
       {
-        "category": "Kontrola PIP",
-        "date": "3 grudnia 2026",
-        "title": "Kontrola PIP w agencji zatrudniającej cudzoziemców",
-        "excerpt": "Dokumenty, zastępstwo i współpraca z inspektorem. Jak przygotować agencję i korzystać z praw kontrolowanego.",
-        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
-        "image": "/blog/kontrola-pip-agencja.png"
-      },
-      {
-        "category": "Kontrola PIP",
-        "date": "3 grudnia 2026",
-        "title": "Kontrola PIP w agencji zatrudniającej cudzoziemców",
-        "excerpt": "Dokumenty, zastępstwo i współpraca z inspektorem. Jak przygotować agencję i korzystać z praw kontrolowanego.",
-        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
-        "image": "/blog/kontrola-pip-agencja.png"
-      },
-      {
         "title": "Rekrutacja pracowników",
         "text": "Kandydaci z Ukrainy, Gruzji, Azji i Ameryki Południowej, sprawdzeni pod kątem kwalifikacji i tytułu pobytowego."
       },
@@ -186,6 +170,14 @@
     "photo": "Grafika wpisu",
     "items": [
       {
+        "category": "Kontrole i PIP",
+        "date": "3 gru 2026",
+        "title": "Kontrola PIP w agencji zatrudniającej cudzoziemców",
+        "excerpt": "Dokumenty cudzoziemców, zastępstwo podczas kontroli, odpowiedzialność i zastrzeżenia do protokołu. Poradnik dla pracodawców i agencji.",
+        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
+        "image": "/blog/kontrola-pip-agencja.png"
+      },
+      {
         "category": "News",
         "date": "28 listopada 2026",
         "title": "Karta pobytu — nowe możliwości przyspieszenia sprawy",
@@ -200,28 +192,12 @@
         "excerpt": "Barometr zawodów na 2027 r. wskazuje 14 zawodów — o połowę mniej niż trzy lata temu. Pokazujemy, która lista naprawdę decyduje o zezwoleniu na pracę.",
         "href": "/blog/zawody-deficytowe-2027-zezwolenie-na-prace.html",
         "image": "/blog/zawody-deficytowe-hala-produkcyjna.webp"
-      },
-      {
-        "category": "Opłaty i pełnomocnictwo",
-        "date": "11 lis 2026",
-        "title": "17 zł, o których wszyscy zapominają. Opłata skarbowa w sprawach cudzoziemców",
-        "excerpt": "Pełna tabela stawek: 440 zł za pobyt i pracę, 640 zł za pobyt stały, 100 zł za kartę pobytu. Kto nie płaci wcale i kiedy pełnomocnictwo jest bezpłatne.",
-        "href": "/blog/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.html",
-        "image": "/blog/og-oplata-skarbowa-cudzoziemcy.png"
-      },
-      {
-        "category": "ZUS i składki",
-        "date": "11 listopada 2026",
-        "title": "Dobrowolne chorobowe 2027. Co cudzoziemiec dostanie z ZUS — i kiedy",
-        "excerpt": "Składka od 36,38 zł, 90 dni czekania i średnia z 12 miesięcy. Dlaczego przy zleceniu i własnej firmie chorobowe chroni też 800+.",
-        "href": "/blog/dobrowolne-chorobowe-2027-cudzoziemiec-zus.html",
-        "image": "/blog/dobrowolne-chorobowe-zus-okienko.webp"
       }
     ],
     "read": "Czytaj artykuł"
   },
   "footer": {
-    "about": "Agencja zatrudnienia i legalizacji pobytu. Certyfikat KRAZ nr 00000.",
+    "about": "Agencja zatrudnienia i legalizacji pobytu cudzoziemców.",
     "candidate": "Dla kandydata",
     "candidate_links": [
       "Oferty pracy",
@@ -237,7 +213,6 @@
       "Zgłoś zapotrzebowanie"
     ],
     "contact": "Kontakt",
-    "address": "ul. Przykładowa 1, Warszawa",
     "privacy": "Polityka prywatności",
     "terms": "Regulamin",
     "copyright": "© {{year}} emigrante.pl"

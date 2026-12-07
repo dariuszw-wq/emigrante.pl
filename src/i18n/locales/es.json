@@ -60,22 +60,6 @@
     "more": "Saber más →",
     "items": [
       {
-        "category": "Inspección laboral",
-        "date": "3 de diciembre de 2026",
-        "title": "Inspección PIP en agencias que emplean a extranjeros",
-        "excerpt": "Documentación, sustituciones y colaboración con la inspección. Guía en polaco.",
-        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
-        "image": "/blog/kontrola-pip-agencja.png"
-      },
-      {
-        "category": "Inspección laboral",
-        "date": "3 de diciembre de 2026",
-        "title": "Inspección PIP en agencias que emplean a extranjeros",
-        "excerpt": "Documentación, sustituciones y colaboración con la inspección. Guía en polaco.",
-        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
-        "image": "/blog/kontrola-pip-agencja.png"
-      },
-      {
         "title": "Selección de personal",
         "text": "Candidatos de Ucrania, Georgia, Asia y América del Sur, verificados en cualificación y situación de residencia."
       },
@@ -186,6 +170,14 @@
     "photo": "Imagen de la entrada",
     "items": [
       {
+        "category": "Inspecciones",
+        "date": "3 dic 2026",
+        "title": "Inspección de la PIP en agencias que emplean a extranjeros",
+        "excerpt": "Documentos de los extranjeros, quién atiende la inspección, responsabilidad y objeciones al acta. Guía para empleadores y agencias.",
+        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
+        "image": "/blog/kontrola-pip-agencja.png"
+      },
+      {
         "category": "Mercado laboral",
         "date": "13 nov 2026",
         "title": "Tu profesión ya no está en la lista de escasez. ¿Y tu permiso de trabajo?",
@@ -200,20 +192,12 @@
         "excerpt": "Tabla completa de tasas: 440 por residencia y trabajo, 640 por residencia permanente, 100 por la tarjeta. Quién no paga nada y cuándo el poder es gratuito.",
         "href": "/blog/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.html",
         "image": "/blog/og-oplata-skarbowa-cudzoziemcy.png"
-      },
-      {
-        "category": "ZUS y cotizaciones",
-        "date": "11 nov 2026",
-        "title": "Seguro voluntario de enfermedad 2027: qué recibe un extranjero del ZUS",
-        "excerpt": "Cotización desde 36,38 zł, 90 días de espera y su relación con la ayuda 800+. Artículo en polaco.",
-        "href": "/blog/dobrowolne-chorobowe-2027-cudzoziemiec-zus.html",
-        "image": "/blog/dobrowolne-chorobowe-zus-okienko.webp"
       }
     ],
     "read": "Leer el artículo"
   },
   "footer": {
-    "about": "Agencia de empleo y legalización de residencia. Certificado KRAZ n.º 00000.",
+    "about": "Agencia de empleo y legalización de residencia para extranjeros.",
     "candidate": "Para candidatos",
     "candidate_links": [
       "Ofertas de trabajo",
@@ -229,7 +213,6 @@
       "Solicitar personal"
     ],
     "contact": "Contacto",
-    "address": "ul. Przykładowa 1, Varsovia",
     "privacy": "Política de privacidad",
     "terms": "Condiciones",
     "copyright": "© {{year}} emigrante.pl"
