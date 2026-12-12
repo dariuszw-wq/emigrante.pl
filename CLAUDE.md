@@ -42,8 +42,15 @@ Zgłoszenia trafiają do wspólnego arkusza Google z polem `site = emigrante.pl`
   canonical, Search Console (sc-domain:emigrante.pl), auto-zgłoszenie do indeksu, JSON-LD, wydajność).
 
 ## Do uzupełnienia
+- **Google Search Console — serwis nie jest podpięty pod konto, z którego korzysta Dariusz**
+  (zrzut z 12.12.2026: pusty ekran powitalny „Dodaj witrynę”). Techniczna strona serwisu jest
+  gotowa, brakuje wyłącznie weryfikacji usługi. Pełna instrukcja i lista adresów do zgłoszenia:
+  `docs/search-console-zadanie.md`. Do czasu podpięcia nie ma czym mierzyć skuteczności SEO
+  i nie da się zgłaszać nowych artykułów do indeksu.
 - Zdjęcia (nazwy plików i rozmiary w `README.md`, sekcja „Zdjęcia — gdzie wgrać”).
 - Numer KRAZ w `src/data/contact.ts` i kluczu `footer.about` w słownikach.
+- Dane rejestrowe Yondalabs sp. z o.o. poza NIP (KRS, REGON) — jeśli mają trafić do stopki,
+  regulaminu lub polityki prywatności. Podmiot zapisany w stałej `OPERATOR` w `src/data/contact.ts`.
 - Podstrony (oferty, blog, case studies, polityka prywatności, regulamin) — dziś linki prowadzą do kotwic.
   Po dodaniu polityki prywatności dopisać jej adresy do konfiguracji czatu (`PRC_CZAT.polityka`), żeby
   pojawił się checkbox zgody RODO.
