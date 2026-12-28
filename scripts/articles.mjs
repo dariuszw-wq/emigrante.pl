@@ -33,7 +33,7 @@ export function inspect(html,path) {
   });
   const internal = u => ["emigrante.pl","www.emigrante.pl"].includes(u.hostname);
   if (!links.some(u => internal(u) && u.pathname !== path &&
-    (["/","/en/","/es/","/uk/","/ru/"].includes(u.pathname) || existsSync("public"+u.pathname)))) errors.push("brak linku wewnętrznego");
+    (["/","/en/","/es/","/uk/","/ru/"].includes(u.pathname) || existsSync("public"+u.pathname) || existsSync("content"+u.pathname)))) errors.push("brak linku wewnętrznego");
   if (!links.some(u => !internal(u))) errors.push("brak linku zewnętrznego");
   return errors;
 }

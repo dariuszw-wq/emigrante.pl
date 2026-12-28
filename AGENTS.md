@@ -17,6 +17,11 @@ Właściciel: Dariusz Włodarczyk — „Prawnik — Specjalizacja: Legalizacja 
 Zamiast przełączania języka na jednym URL publikuj każdą wersję jako niezależną stronę HTML z własnym adresem, treścią, metadanymi, canonical, wzajemnymi hreflang i wpisem w sitemap. Traktuj pozycjonowanie we wszystkich językach jako priorytet i sprawdzaj wynik bez JavaScript.
 Eksponuj legalizację pobytu, poradnik i aktualności. Oferty pracy i obsługę pracodawców umieszczaj w usługach. Publikuj najpierw polski oryginał, następnie zweryfikowane tłumaczenia, potem odnośniki do właściwych wersji w mediach społecznościowych.
 
+## Podstrony wpisów
+Każdy przetłumaczony wpis publikuj na osobnej podstronie w katalogu języka. Zamiast polskiego lub ogólnego tytułu użyj konkretnego tytułu oddającego temat artykułu w języku pełnej treści. Zachowaj identyczny tytuł w karcie wpisu, title, H1, og:title, twitter:title i headline. Sprawdź zgodność językową redakcyjnie przed publikacją. Samo tłumaczenie zapowiedzi nie stanowi tłumaczenia artykułu.
+
+W src/i18n/locales/{lang}.json w blog.items ustaw original na ścieżkę polskiego wpisu, href na /{lang}/blog/{slug}.html oraz przetłumaczone title, excerpt, category, date i właściwe image. W content/{lang}/blog/{slug}.html zapisz treść od akapitów i śródtytułów bez H1. Generator npm run build dodaje nagłówki, metadane, linki zwrotne i wpisy sitemap.
+
 ## Aktualności
 Stosuj H1, title, śródtytuły H2, minimum 500 znaków ze spacjami w akapitach, co najmniej jeden link wewnętrzny i jeden zewnętrzny do wiarygodnego źródła. Sprawdź każdy język przez npm run audit:articles. To standard redakcyjny serwisu.
 Przed emisją reklam sprawdź oryginalność, aktualność i wartość treści, działanie linków, prawa do materiałów oraz zgodność z bieżącymi zasadami Google dla wydawców. Nie umieszczaj reklam przy nawigacji, czacie i przyciskach w sposób sprzyjający przypadkowym kliknięciom. Oddziel je od treści, nie zachęcaj do kliknięć i nie dopuszczaj przewagi reklam nad treścią. Przed aktywacją zweryfikuj politykę prywatności, wymagane zgody i certyfikowaną CMP dla reklam spersonalizowanych w EOG, Wielkiej Brytanii i Szwajcarii.

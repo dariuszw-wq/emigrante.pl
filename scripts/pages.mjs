@@ -1,3 +1,4 @@
+import { generateTranslations } from "./translations.mjs";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { LANGS, home, render } from "../node_modules/.ssr/render.js";
 
@@ -36,3 +37,5 @@ for (const lang of LANGS) {
   writeFileSync("dist" + home(lang) + "index.html", html);
   console.log(url, title);
 }
+
+generateTranslations();
