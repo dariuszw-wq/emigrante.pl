@@ -63,11 +63,12 @@ article a.fb-share:focus-visible{outline:3px solid #163456;outline-offset:3px}
       const html = readFileSync(path, "utf8");
       const url = origin + home(lang) + "blog/" + file;
       if (!labels[lang] || !html.includes('rel="canonical" href="' + url + '"') ||
-          html.split("</article>").length !== 2) throw Error(path);
+          html.split("</h1>").length !== 2 || html.split("</article>").length !== 2) throw Error(path);
       const button = `<a class="fb-share" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}" target="_blank" rel="noopener noreferrer">
 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M14 23V13h3.4l.6-4h-4V6.5C14 5.3 14.5 5 16 5h2V1.4A22 22 0 0 0 14.8 1C11.5 1 10 3 10 6v3H7v4h3v10z"/></svg>
 ${labels[lang]}</a>`;
       writeFileSync(path, html.replace("</head>", style + "</head>")
+        .replace("</h1>", "</h1>\n" + button)
         .replace("</article>", button + "</article>"));
     }
   }
