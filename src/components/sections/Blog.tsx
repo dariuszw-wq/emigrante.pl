@@ -1,6 +1,5 @@
 import { useTranslation } from "react-i18next";
 import { ArrowRight } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { ImageSlot } from "@/components/ImageSlot";
 
 /**
@@ -10,6 +9,7 @@ import { ImageSlot } from "@/components/ImageSlot";
 const BLOG_IMAGES = Array.from({ length: 12 }, (_, i) => `/blog/blog-${String(i + 1).padStart(2, "0")}.jpg`);
 
 interface Post {
+  section: "guide" | "news";
   category: string;
   date: string;
   title: string;
@@ -21,21 +21,15 @@ interface Post {
 }
 
 export function Blog() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const items = t("blog.items", { returnObjects: true }) as Post[];
   return (
-    <section id="blog" className="container-site pt-10 pb-20">
-      <div className="flex justify-between items-end gap-6 flex-wrap">
-        <div>
-          <span className="kicker">{t("blog.kicker")}</span>
-          <h2 className="h2-section">{t("blog.title")}</h2>
-        </div>
-        <Button asChild variant="outline" size="md">
-          <a href="#blog">{t("blog.all")}</a>
-        </Button>
-      </div>
-      <div className="grid grid-cols-[repeat(auto-fill,minmax(300px,1fr))] gap-5 mt-9">
-        {items.map((w, i) => {
+    <div id="blog" className="container-site grid gap-10 py-12 lg:grid-cols-2">
+      {(["guide","news"] as const).map(section => (
+      <section key={section} id={section === "guide" ? "poradnik" : "aktualnosci"}>
+        <h2 className="h2-section">{t("nav." + section)}</h2>
+        <div className="grid gap-5 mt-8">
+        {items.filter(w => w.section === section).map((w, i) => {
           const Card = w.href ? "a" : "article";
           return (
             <Card
@@ -55,13 +49,15 @@ export function Blog() {
               <p className="text-[14px] leading-[1.55] text-muted">{w.excerpt}</p>
               {w.href && (
                 <span className="mt-auto pt-1 inline-flex items-center gap-1 text-[14px] font-bold text-lime-text">
-                  {t("blog.read")} <ArrowRight size={15} />
+                  {t("blog.read")}{i18n.language !== "pl" && w.href.startsWith("/blog/") && " (" + t("blog.polish") + ")"} <ArrowRight size={15} />
                 </span>
               )}
             </Card>
           );
         })}
       </div>
-    </section>
+      </section>
+      ))}
+    </div>
   );
 }

@@ -4,6 +4,7 @@ import tailwindcss from "@tailwindcss/vite";
 import path from "node:path";
 
 export default defineConfig({
+  build: { copyPublicDir: !process.argv.includes("--ssr") },
   base: process.env.SITE_BASE || "/",
   plugins: [react(), tailwindcss()],
   resolve: {

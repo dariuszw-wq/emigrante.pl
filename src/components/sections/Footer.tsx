@@ -1,12 +1,12 @@
 import { useTranslation } from "react-i18next";
-import { LANGS } from "@/i18n";
+import { LANGS, home } from "@/i18n";
 import { CONTACT, OPERATOR } from "@/data/contact";
 
 const CANDIDATE_HREFS = ["#oferty", "#legalizacja", "#blog", "#zgloszenie"];
 const EMPLOYER_HREFS = ["#uslugi", "#kalkulator", "#realizacje", "#zgloszenie"];
 
 export function Footer() {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const candidate = t("footer.candidate_links", { returnObjects: true }) as string[];
   const employer = t("footer.employer_links", { returnObjects: true }) as string[];
 
@@ -59,9 +59,9 @@ export function Footer() {
           <a href="#" className="hover:text-lime">{t("footer.terms")}</a>
           <span>·</span>
           {LANGS.map((l) => (
-            <button key={l} type="button" lang={l} onClick={() => i18n.changeLanguage(l)} className="uppercase cursor-pointer hover:text-lime">
+            <a key={l} lang={l} hrefLang={l} href={home(l)} className="uppercase cursor-pointer hover:text-lime">
               {l}
-            </button>
+            </a>
           ))}
         </span>
       </div>

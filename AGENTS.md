@@ -13,8 +13,17 @@ Właściciel: Dariusz Włodarczyk — „Prawnik — Specjalizacja: Legalizacja 
 - Kopie zapasowe: wyłącznie repozytorium GitHub. Bez mirrorów na Google Drive.
 - Wszystkie prace prowadzimy w Codex — **nie w Codex Cowork** (żadnych zadań w sandboksie Cowork).
 
+## Priorytety SEO i publikacji (2026-12-28)
+Zamiast przełączania języka na jednym URL publikuj każdą wersję jako niezależną stronę HTML z własnym adresem, treścią, metadanymi, canonical, wzajemnymi hreflang i wpisem w sitemap. Traktuj pozycjonowanie we wszystkich językach jako priorytet i sprawdzaj wynik bez JavaScript.
+Eksponuj legalizację pobytu, poradnik i aktualności. Oferty pracy i obsługę pracodawców umieszczaj w usługach. Publikuj najpierw polski oryginał, następnie zweryfikowane tłumaczenia, potem odnośniki do właściwych wersji w mediach społecznościowych.
+
+## Aktualności
+Stosuj H1, title, śródtytuły H2, minimum 500 znaków ze spacjami w akapitach, co najmniej jeden link wewnętrzny i jeden zewnętrzny do wiarygodnego źródła. Sprawdź każdy język przez npm run audit:articles. To standard redakcyjny serwisu.
+Przed emisją reklam sprawdź oryginalność, aktualność i wartość treści, działanie linków, prawa do materiałów oraz zgodność z bieżącymi zasadami Google dla wydawców. Nie umieszczaj reklam przy nawigacji, czacie i przyciskach w sposób sprzyjający przypadkowym kliknięciom. Oddziel je od treści, nie zachęcaj do kliknięć i nie dopuszczaj przewagi reklam nad treścią. Przed aktywacją zweryfikuj politykę prywatności, wymagane zgody i certyfikowaną CMP dla reklam spersonalizowanych w EOG, Wielkiej Brytanii i Szwajcarii.
+Źródła: https://support.google.com/adsense/answer/48182?hl=pl oraz https://support.google.com/adsense/answer/13554116?hl=pl
+
 ## Stack i wdrożenie
-- Vite + React 19 + TypeScript + Tailwind v4 + shadcn/ui; i18n PL/EN/UK/RU/ES (`react-i18next`, `?lang=`).
+- Vite + React 19 + TypeScript + Tailwind v4 + shadcn/ui; i18n PL/EN/UK/RU/ES (`react-i18next`, osobne ścieżki).
 - Hosting: GitHub Pages przez `.github/workflows/deploy.yml`. Push na `main` = deploy (~1 min).
 - Przed commitem: `npm run build` musi przejść. Commit kończymy linią
   `Co-Authored-By: Codex Opus 5 <noreply@anthropic.com>`.

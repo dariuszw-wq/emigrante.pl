@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && node scripts/make-404.mjs",
+    "audit:articles": "node scripts/articles.mjs",
+    "build": "node scripts/articles.mjs && tsc -b && vite build && vite build --ssr src/render.tsx --outDir node_modules/.ssr --emptyOutDir && node scripts/pages.mjs && node scripts/make-404.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -28,6 +29,7 @@
     "@types/react": "^19.1.5",
     "@types/react-dom": "^19.1.5",
     "@vitejs/plugin-react": "^4.5.0",
+    "parse5": "^7.3.0",
     "tailwindcss": "^4.1.8",
     "typescript": "~5.8.3",
     "vite": "^6.3.5"

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "emigrante.pl — Trabajo en Polonia, legal y sin costes ocultos",
-    "description": "Agencia de empleo y legalización de residencia para extranjeros en Polonia. Empleadores verificados, contrato antes del primer turno, atención en 5 idiomas."
+    "title": "Permisos de residencia en Polonia | emigrante.pl",
+    "description": "Te ayudamos a residir y trabajar legalmente en Polonia. Descubre cómo podemos ayudarte a preparar los documentos y tramitar tu tarjeta de residencia."
   },
   "topbar": {
     "hours": "Lun–Vie 8:00–18:00"
@@ -15,14 +15,16 @@
     "blog": "Blog",
     "contact": "Contacto",
     "apply": "Enviar solicitud",
-    "menu": "Menú"
+    "menu": "Menú",
+    "guide": "Guía para extranjeros",
+    "news": "Actualidad"
   },
   "hero": {
-    "badge": "Agencia de empleo · certificado KRAZ",
-    "title_before": "Trabajo en Polonia, ",
-    "title_accent": "legal",
-    "title_after": " y sin costes ocultos.",
-    "lead": "Conectamos a extranjeros con empleadores verificados y gestionamos toda la legalización de residencia y trabajo. Hablamos tu idioma y firmas el contrato antes del primer turno.",
+    "badge": "Atención en 5 idiomas",
+    "title_before": "Permisos de residencia ",
+    "title_accent": "en Polonia",
+    "title_after": "",
+    "lead": "Te ayudamos a residir y trabajar legalmente en Polonia. Descubre cómo podemos ayudarte a preparar los documentos y tramitar tu tarjeta de residencia.",
     "cta_jobs": "Ver ofertas de trabajo",
     "cta_employer": "Soy empleador",
     "stat_hired": "personas contratadas",
@@ -175,7 +177,8 @@
         "title": "Inspección de la PIP en agencias que emplean a extranjeros",
         "excerpt": "Documentos de los extranjeros, quién atiende la inspección, responsabilidad y objeciones al acta. Guía para empleadores y agencias.",
         "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
-        "image": "/blog/kontrola-pip-agencja.png"
+        "image": "/blog/kontrola-pip-agencja.png",
+        "section": "guide"
       },
       {
         "category": "Mercado laboral",
@@ -183,7 +186,8 @@
         "title": "Tu profesión ya no está en la lista de escasez. ¿Y tu permiso de trabajo?",
         "excerpt": "El barómetro de profesiones para 2027 señala 14 ocupaciones con escasez, la mitad que hace tres años. Mostramos qué lista decide de verdad tu permiso de trabajo.",
         "href": "/blog/zawody-deficytowe-2027-zezwolenie-na-prace.html",
-        "image": "/blog/zawody-deficytowe-hala-produkcyjna.webp"
+        "image": "/blog/zawody-deficytowe-hala-produkcyjna.webp",
+        "section": "news"
       },
       {
         "category": "Tasas y poder notarial",
@@ -191,10 +195,12 @@
         "title": "Los 17 eslotis que todos olvidan. El impuesto de actos en casos de extranjeros",
         "excerpt": "Tabla completa de tasas: 440 por residencia y trabajo, 640 por residencia permanente, 100 por la tarjeta. Quién no paga nada y cuándo el poder es gratuito.",
         "href": "/blog/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.html",
-        "image": "/blog/og-oplata-skarbowa-cudzoziemcy.png"
+        "image": "/blog/og-oplata-skarbowa-cudzoziemcy.png",
+        "section": "guide"
       }
     ],
-    "read": "Leer el artículo"
+    "read": "Leer el artículo",
+    "polish": "en polaco"
   },
   "footer": {
     "about": "Agencia de empleo y legalización de residencia para extranjeros.",

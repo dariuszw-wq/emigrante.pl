@@ -2,6 +2,15 @@
 <html lang="pl">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      const legacy = new URL(location.href);
+      const lang = legacy.searchParams.get("lang")?.toLowerCase();
+      if (legacy.pathname === "/" && ["pl","en","uk","ru","es"].includes(lang)) {
+        legacy.searchParams.delete("lang");
+        legacy.pathname = lang === "pl" ? "/" : "/" + lang + "/";
+        location.replace(legacy.href);
+      }
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="theme-color" content="#0b1f3a" />

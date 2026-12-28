@@ -37,15 +37,15 @@ export default function App() {
       <Nav />
       <main>
         <Hero stats={stats} />
-        <Logos />
-        <Jobs jobs={jobs} />
-        <Services />
         <Legal />
+        <Blog />
+        <Services />
+        <Jobs jobs={jobs} />
+        <Logos />
         <StatsBand stats={stats} />
         <Calculator fees={fees} />
         <Cases />
         <Testimonials items={testimonials} />
-        <Blog />
         <ContactChat />
       </main>
       <Footer />

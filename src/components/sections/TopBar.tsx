@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { LANGS } from "@/i18n";
+import { LANGS, home } from "@/i18n";
 import { cn } from "@/lib/utils";
 import { CONTACT } from "@/data/contact";
 
@@ -16,11 +16,7 @@ export function TopBar() {
         </div>
         <div className="flex gap-[14px]" role="group" aria-label="Language">
           {LANGS.map((l) => (
-            <button
-              key={l}
-              type="button"
-              lang={l}
-              onClick={() => i18n.changeLanguage(l)}
+            <a key={l} lang={l} hrefLang={l} href={home(l)}
               aria-current={current === l ? "true" : undefined}
               className={cn(
                 "uppercase cursor-pointer transition-opacity hover:opacity-100",
@@ -28,7 +24,7 @@ export function TopBar() {
               )}
             >
               {l}
-            </button>
+            </a>
           ))}
         </div>
       </div>

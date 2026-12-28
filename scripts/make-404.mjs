@@ -10,7 +10,7 @@ const OUT = "dist/404.html";
 
 let html = readFileSync(SRC, "utf8");
 
-html = html.replace(/\s*<link rel="canonical"[^>]*>/g, "");
+html = html.replace(/\s*<link rel="(?:canonical|alternate)"[^>]*>/g, "");
 html = html.replace(
   /(<meta name="viewport"[^>]*>)/,
   '$1\n    <meta name="robots" content="noindex, follow" />',

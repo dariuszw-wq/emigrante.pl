@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "emigrante.pl — Work in Poland, legally and with no hidden fees",
-    "description": "Employment and residence-legalisation agency for foreigners in Poland. Verified employers, a contract before your first shift, support in 5 languages."
+    "title": "Residence permits in Poland | emigrante.pl",
+    "description": "We help you live and work legally in Poland. Find out how we can help you prepare documents and handle your residence card application."
   },
   "topbar": {
     "hours": "Mon–Fri 8:00–18:00"
@@ -15,14 +15,16 @@
     "blog": "Blog",
     "contact": "Contact",
     "apply": "Send an enquiry",
-    "menu": "Menu"
+    "menu": "Menu",
+    "guide": "Guide for foreigners",
+    "news": "News"
   },
   "hero": {
-    "badge": "Employment agency · KRAZ certificate",
-    "title_before": "Work in Poland, ",
-    "title_accent": "legally",
-    "title_after": " and with no hidden fees.",
-    "lead": "We connect foreigners with verified employers and handle the entire residence and work legalisation. We speak your language, and you get a contract before your first shift.",
+    "badge": "Support in 5 languages",
+    "title_before": "Residence permits ",
+    "title_accent": "in Poland",
+    "title_after": "",
+    "lead": "We help you live and work legally in Poland. Find out how we can help you prepare documents and handle your residence card application.",
     "cta_jobs": "See job offers",
     "cta_employer": "I'm an employer",
     "stat_hired": "people employed",
@@ -175,7 +177,8 @@
         "title": "PIP inspections at agencies employing foreigners",
         "excerpt": "Foreign workers' documents, who stands in during an inspection, liability and objections to the report. A guide for employers and agencies.",
         "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
-        "image": "/blog/kontrola-pip-agencja.png"
+        "image": "/blog/kontrola-pip-agencja.png",
+        "section": "guide"
       },
       {
         "category": "Labour market",
@@ -183,7 +186,8 @@
         "title": "Your occupation is off the shortage list. What about your work permit?",
         "excerpt": "Poland's 2027 occupational barometer names 14 shortage occupations, half as many as three years ago. We show which list actually decides your work permit.",
         "href": "/blog/zawody-deficytowe-2027-zezwolenie-na-prace.html",
-        "image": "/blog/zawody-deficytowe-hala-produkcyjna.webp"
+        "image": "/blog/zawody-deficytowe-hala-produkcyjna.webp",
+        "section": "news"
       },
       {
         "category": "Fees and power of attorney",
@@ -191,10 +195,12 @@
         "title": "The PLN 17 everyone forgets. Stamp duty in foreigners' cases",
         "excerpt": "Full rate table: PLN 440 for a work-and-residence permit, 640 for permanent residence, 100 for the card itself. Who pays nothing and when a power of attorney is free.",
         "href": "/blog/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.html",
-        "image": "/blog/og-oplata-skarbowa-cudzoziemcy.png"
+        "image": "/blog/og-oplata-skarbowa-cudzoziemcy.png",
+        "section": "guide"
       }
     ],
-    "read": "Read the article"
+    "read": "Read the article",
+    "polish": "in Polish"
   },
   "footer": {
     "about": "Employment and residence-legalisation agency for foreign nationals.",

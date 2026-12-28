@@ -93,3 +93,5 @@
   -webkit-mask-image: linear-gradient(to bottom, transparent, #000 10%, #000 90%, transparent);
   mask-image: linear-gradient(to bottom, transparent, #000 10%, #000 90%, transparent);
 }
+
+:target { scroll-margin-top: 6rem; }

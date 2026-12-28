@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "emigrante.pl — Praca w Polsce, legalnie i bez ukrytych opłat",
-    "description": "Agencja zatrudnienia i legalizacji pobytu dla cudzoziemców w Polsce. Sprawdzeni pracodawcy, umowa przed pierwszą zmianą, obsługa w 5 językach."
+    "title": "Legalizacja pobytu w Polsce | emigrante.pl",
+    "description": "Pomagamy w sprawach pobytu i pracy w Polsce. Sprawdź, jak możemy pomóc w przygotowaniu dokumentów i prowadzeniu sprawy o kartę pobytu."
   },
   "topbar": {
     "hours": "Pon–Pt 8:00–18:00"
@@ -15,14 +15,16 @@
     "blog": "Blog",
     "contact": "Kontakt",
     "apply": "Wyślij zgłoszenie",
-    "menu": "Menu"
+    "menu": "Menu",
+    "guide": "Poradnik cudzoziemca",
+    "news": "Aktualności"
   },
   "hero": {
-    "badge": "Agencja zatrudnienia · certyfikat KRAZ",
-    "title_before": "Praca w Polsce, ",
-    "title_accent": "legalnie",
-    "title_after": " i bez ukrytych opłat.",
-    "lead": "Łączymy cudzoziemców ze sprawdzonymi pracodawcami i prowadzimy całą legalizację pobytu i pracy. Rozmawiamy w Twoim języku, umowa przed pierwszą zmianą.",
+    "badge": "Obsługa w 5 językach",
+    "title_before": "Legalizacja pobytu ",
+    "title_accent": "w Polsce",
+    "title_after": "",
+    "lead": "Pomagamy w sprawach pobytu i pracy w Polsce. Sprawdź, jak możemy pomóc w przygotowaniu dokumentów i prowadzeniu sprawy o kartę pobytu.",
     "cta_jobs": "Zobacz oferty pracy",
     "cta_employer": "Jestem pracodawcą",
     "stat_hired": "zatrudnionych osób",
@@ -175,7 +177,8 @@
         "title": "Kontrola PIP w agencji zatrudniającej cudzoziemców",
         "excerpt": "Dokumenty cudzoziemców, zastępstwo podczas kontroli, odpowiedzialność i zastrzeżenia do protokołu. Poradnik dla pracodawców i agencji.",
         "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
-        "image": "/blog/kontrola-pip-agencja.png"
+        "image": "/blog/kontrola-pip-agencja.png",
+        "section": "guide"
       },
       {
         "category": "News",
@@ -183,7 +186,8 @@
         "title": "Karta pobytu — nowe możliwości przyspieszenia sprawy",
         "excerpt": "Nasza kancelaria monitoruje sprawy o pobyt czasowy i pracę oraz podejmuje interwencje. Liczne wydane karty pobytu potwierdzają efekty tych działań.",
         "href": "/blog/karta-pobytu-przyspieszenie.html",
-        "image": "/og-image.png"
+        "image": "/og-image.png",
+        "section": "news"
       },
       {
         "category": "Rynek pracy",
@@ -191,10 +195,12 @@
         "title": "Twojego zawodu nie ma już na liście deficytowych. Co z zezwoleniem na pracę?",
         "excerpt": "Barometr zawodów na 2027 r. wskazuje 14 zawodów — o połowę mniej niż trzy lata temu. Pokazujemy, która lista naprawdę decyduje o zezwoleniu na pracę.",
         "href": "/blog/zawody-deficytowe-2027-zezwolenie-na-prace.html",
-        "image": "/blog/zawody-deficytowe-hala-produkcyjna.webp"
+        "image": "/blog/zawody-deficytowe-hala-produkcyjna.webp",
+        "section": "news"
       }
     ],
-    "read": "Czytaj artykuł"
+    "read": "Czytaj artykuł",
+    "polish": "po polsku"
   },
   "footer": {
     "about": "Agencja zatrudnienia i legalizacji pobytu cudzoziemców.",

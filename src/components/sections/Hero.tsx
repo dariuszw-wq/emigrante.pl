@@ -46,13 +46,13 @@ export function Hero({ stats }: { stats: Stats }) {
     { value: stats.years, suffix: "", label: t("hero.stat_years") },
   ].filter((c): c is { value: number; suffix: string; label: string } => c.value !== null);
   return (
-    <section className="container-site pt-[clamp(48px,7vw,96px)] pb-10 grid grid-cols-[repeat(auto-fit,minmax(320px,1fr))] gap-x-[clamp(24px,4vw,64px)] gap-y-12 items-center">
+    <section className="container-site pt-[clamp(48px,7vw,96px)] pb-10 grid grid-cols-[repeat(auto-fit,minmax(min(320px,100%),1fr))] gap-x-[clamp(24px,4vw,64px)] gap-y-12 items-center">
       <div>
         <span className="inline-flex items-center gap-2 px-[14px] py-2 rounded-full bg-lime-tint text-lime-text font-bold text-[13px]">
           <span className="size-2 rounded-full bg-dot" />
           {t("hero.badge")}
         </span>
-        <h1 className="font-display font-extrabold text-[clamp(42px,5.6vw,76px)] leading-[1.02] tracking-[-0.03em] mt-[22px] max-w-[14ch]">
+        <h1 className="font-display font-extrabold text-[clamp(42px,5.6vw,76px)] leading-[1.02] tracking-[-0.03em] mt-[22px] break-words">
           {t("hero.title_before")}
           <span className="text-olive">{t("hero.title_accent")}</span>
           {t("hero.title_after")}
@@ -60,10 +60,10 @@ export function Hero({ stats }: { stats: Stats }) {
         <p className="text-[18px] leading-[1.6] mt-[22px] max-w-[50ch] text-ink-2">{t("hero.lead")}</p>
         <div className="flex gap-3 flex-wrap mt-[30px]">
           <Button asChild variant="navy" size="lg">
-            <a href="#oferty">{t("hero.cta_jobs")}</a>
+            <a href="#legalizacja">{t("nav.legal")}</a>
           </Button>
           <Button asChild variant="lime" size="lg">
-            <a href="#kalkulator">{t("hero.cta_employer")}</a>
+            <a href="#poradnik">{t("nav.guide")}</a>
           </Button>
         </div>
 
@@ -85,8 +85,8 @@ export function Hero({ stats }: { stats: Stats }) {
             <Check size={18} strokeWidth={3} />
           </span>
           <div>
-            <div className="font-extrabold text-[14px]">{t("hero.float_title")}</div>
-            <div className="text-[12px] text-muted">{t("hero.float_sub")}</div>
+            <div className="font-extrabold text-[14px]">{t("nav.contact")}</div>
+            <div className="text-[12px] text-muted">{t("hero.badge")}</div>
           </div>
         </div>
       </div>
