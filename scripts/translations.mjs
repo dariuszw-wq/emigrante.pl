@@ -7,7 +7,7 @@ const locales = {en:"en_GB", es:"es_ES", uk:"uk_UA", ru:"ru_RU"};
 const read = path => readFileSync(path,"utf8");
 const escape = s => s.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll('"',"&quot;");
 
-const logo = '<img src="/emigrante-foto.svg" alt="Emigrante Europa" width="212" height="50" style="display:block;width:212px;max-width:100%;height:auto;border-radius:0" />';
+const logo = '<img src="/emigrante-foto.svg" alt="Emigrante Poland" width="212" height="50" style="display:block;width:212px;max-width:100%;height:auto;border-radius:0" />';
 
 export function articlePage(lang, post, body, alternates, chat) {
   const {title, href, excerpt, image} = post;

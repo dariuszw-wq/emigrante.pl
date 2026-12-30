@@ -36,7 +36,7 @@ export function Logo({ className }: { className?: string }) {
       href="#"
       className={cn("block w-[min(212px,60vw)]", className)}
     >
-      <img src="/emigrante-foto.svg" alt="Emigrante Europa" width="212" height="50" className="block h-auto max-w-full" />
+      <img src="/emigrante-foto.svg" alt="Emigrante Poland" width="212" height="50" className="block h-auto max-w-full" />
     </a>
   );
 }

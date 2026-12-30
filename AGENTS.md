@@ -54,5 +54,5 @@ Zgłoszenia trafiają do wspólnego arkusza Google z polem `site = emigrante.pl`
 
 ## Fotografie artykułów
 Do każdego artykułu dobierz realistyczne zdjęcie w stylu reportażowym, z naturalnym światłem i sceną odpowiadającą tematowi. Użyj tego samego pliku we wszystkich wersjach językowych i umieść na zdjęciu czytelną informację o wykorzystaniu SI.
-Na fotografiach artykułów umieszczaj w prawym dolnym rogu zatwierdzone logo Emigrante Europa z limonkową literą „e” i dwunastoma złotymi gwiazdami z pliku public/emigrante-foto.svg.
-Na zdjęciach artykułów 1200 × 630 px wtop w lewy dolny róg napis „Zdjęcie wykonane z pomocą SI · AI-generated” białą czcionką Arial Bold 14 px na delikatnym ciemnym gradiencie (początek tekstu x=34, linia bazowa y=601). Zachowaj logo Emigrante Europa o szerokości 300 px w prawym dolnym rogu (x=870, y=535), a przy zmianie rozdzielczości skaluj oba oznaczenia proporcjonalnie.
+Na fotografiach artykułów umieszczaj w prawym dolnym rogu zatwierdzone logo Emigrante Poland z limonkową literą „e” i dwunastoma złotymi gwiazdami z pliku public/emigrante-foto.svg.
+Na zdjęciach artykułów 1200 × 630 px wtop w lewy dolny róg napis „Zdjęcie wykonane z pomocą SI · AI-generated” białą czcionką Arial Bold 14 px na delikatnym ciemnym gradiencie (początek tekstu x=34, linia bazowa y=601). Zachowaj logo Emigrante Poland o szerokości 300 px w prawym dolnym rogu (x=870, y=535), a przy zmianie rozdzielczości skaluj oba oznaczenia proporcjonalnie.
