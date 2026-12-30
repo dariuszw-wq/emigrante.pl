@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "audit:articles": "node scripts/articles.mjs",
+    "audit:articles": "node scripts/audit-translations.mjs",
     "build": "node --test scripts/translations.test.mjs && node scripts/articles.mjs && tsc -b && vite build && vite build --ssr src/render.tsx --outDir node_modules/.ssr --emptyOutDir && node scripts/pages.mjs && node scripts/make-404.mjs",
     "preview": "vite preview"
   },

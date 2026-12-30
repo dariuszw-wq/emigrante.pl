@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from "node:fs";
 import { dirname } from "node:path";
 import { inspect } from "./articles.mjs";
 
@@ -13,7 +13,7 @@ export function articlePage(lang, post, body, alternates, chat) {
   const name = escape(title);
   const description = escape(excerpt);
   const schema = JSON.stringify({"@context":"https://schema.org","@type":"Article",
-    headline:title, description:excerpt, inLanguage:lang, url, mainEntityOfPage:url,
+    datePublished:post.date, headline:title, description:excerpt, inLanguage:lang, url, mainEntityOfPage:url,
     translationOfWork:{"@id":origin + post.original}, image:origin + image}).replaceAll("<","\\u003c");
   return `<!doctype html>
 <html lang="${lang}">
@@ -41,6 +41,10 @@ header{display:flex;justify-content:space-between;align-items:center;gap:1rem;fl
 a{color:#305d22;text-underline-offset:.2em}header a{font-weight:700}h1,h2,h3{line-height:1.16;text-wrap:balance}
 h1{font-size:clamp(2rem,5vw,3.35rem);letter-spacing:-.03em;margin:1rem 0}h2{margin-top:2em}
 img,video{max-width:100%;height:auto;border-radius:1rem}table{display:block;overflow:auto}td,th{padding:.5rem;border-bottom:1px solid #ccd5dc}
+article button{background:#0b1f3a;color:white;font:inherit;padding:.6rem 1rem;border:none;border-radius:2rem;cursor:pointer}
+article .cta-row{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+article .box,article .cta{margin:2rem 0;padding:1rem;background:#f4f7ed;border-radius:1rem}
+article .box h2,article .cta h2{margin-top:0}
 </style>
 </head>
 <body>
@@ -55,19 +59,19 @@ ${chat}
 }
 
 export function generateTranslations() {
-  // Dotychczasowe zapowiedzi mają jawne oznaczenie języka polskiego.
-  const legacy = new Set([
-    "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
-    "/blog/zawody-deficytowe-2027-zezwolenie-na-prace.html",
-    "/blog/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.html",
-  ]);
+  const originals = JSON.parse(read("src/i18n/locales/pl.json")).blog.items;
+  const catalog = new Map(originals.map(p => [p.href,p]));
+  const files = readdirSync("public/blog").filter(f => f.endsWith(".html"));
+  if (files.length !== originals.length || files.some(f => !catalog.has("/blog/"+f)))
+    throw Error("Niepełny katalog polskich wpisów");
   const groups = new Map();
   const used = new Set();
   for (const lang of Object.keys(locales)) {
     const data = JSON.parse(read("src/i18n/locales/"+lang+".json"));
     for (const post of data.blog.items) {
       const {href, original, title} = post;
-      if (!original && legacy.has(href)) continue;
+      if (!catalog.has(original) || title === catalog.get(original).title || post.section !== catalog.get(original).section)
+        throw Error("Brak odpowiednika lub tłumaczenia tytułu: "+href);
       if (!/^\/blog\/[a-z0-9-]+\.html$/.test(original) || !existsSync("public"+original)
         || !href?.startsWith("/"+lang+"/blog/") || !/^\/[a-z]{2}\/blog\/[a-z0-9-]+\.html$/.test(href)
         || used.has(href) || existsSync("public"+href) || !title?.trim() || !post.excerpt?.trim()
@@ -79,6 +83,10 @@ export function generateTranslations() {
       group.set(lang,post);
     }
   }
+  for (const original of catalog.keys()) {
+    if (groups.get(original)?.size !== Object.keys(locales).length)
+      throw Error("Brakuje tłumaczenia: "+original);
+  }
   const chat = read("index.html").match(/<script src="\/czat-jezyki.js"[\s\S]*?<\/script>\s*<script[\s\S]*?<\/script>/)[0];
   let sitemap = read("dist/sitemap.xml");
   for (const [original,group] of groups) {
@@ -86,10 +94,12 @@ export function generateTranslations() {
     const alternates = [...paths,["x-default",original]].map(([l,path]) =>
       `<link rel="alternate" hreflang="${l}" href="${origin + path}">`).join("\n");
     const source = "dist"+original;
-    writeFileSync(source,read(source).replace("</head>",alternates+"\n</head>"));
+    const languages = lang => paths.map(([l,path]) =>
+      `<a lang="${l}" hreflang="${l}" href="${path}"${lang===l?' aria-current="page"':''}>${l.toUpperCase()}</a>`).join(" · ");
+    writeFileSync(source,read(source).replace("</head>",alternates+"\n</head>")
+      .replace("<h1", '<nav aria-label="Język artykułu">'+languages("pl")+'</nav><h1'));
     for (const [lang,post] of group) {
-      post.languages = paths.map(([l,path]) =>
-        `<a lang="${l}" hreflang="${l}" href="${path}"${lang===l?' aria-current="page"':''}>${l.toUpperCase()}</a>`).join(" · ");
+      post.languages = languages(lang);
       const html = articlePage(lang,post,read("content"+post.href),alternates,chat);
       const errors = inspect(html,post.href);
       if (errors.length) throw Error(post.href+" "+errors.join(", "));

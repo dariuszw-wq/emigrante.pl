@@ -21,7 +21,7 @@ interface Post {
 }
 
 export function Blog() {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const items = t("blog.items", { returnObjects: true }) as Post[];
   return (
     <div id="blog" className="container-site grid gap-10 py-12 lg:grid-cols-2">
@@ -49,7 +49,7 @@ export function Blog() {
               <p className="text-[14px] leading-[1.55] text-muted">{w.excerpt}</p>
               {w.href && (
                 <span className="mt-auto pt-1 inline-flex items-center gap-1 text-[14px] font-bold text-lime-text">
-                  {t("blog.read")}{i18n.language !== "pl" && w.href.startsWith("/blog/") && " (" + t("blog.polish") + ")"} <ArrowRight size={15} />
+                  {t("blog.read")} <ArrowRight size={15} />
                 </span>
               )}
             </Card>

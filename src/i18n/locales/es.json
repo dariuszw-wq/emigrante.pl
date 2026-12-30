@@ -172,31 +172,144 @@
     "photo": "Imagen de la entrada",
     "items": [
       {
-        "category": "Inspecciones",
-        "date": "3 dic 2026",
-        "title": "Inspección de la PIP en agencias que emplean a extranjeros",
-        "excerpt": "Documentos de los extranjeros, quién atiende la inspección, responsabilidad y objeciones al acta. Guía para empleadores y agencias.",
-        "href": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
-        "image": "/blog/kontrola-pip-agencja.png",
-        "section": "guide"
+        "original": "/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
+        "href": "/es/blog/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.html",
+        "section": "guide",
+        "category": "Guía para extranjeros",
+        "date": "2026-12-03",
+        "title": "Cómo preparar una inspección de la PIP en una agencia que contrata a extranjeros",
+        "excerpt": "El inspector llega a la agencia, el responsable de la legalización laboral está de vacaciones y los documentos son almacenados en una oficina externa.",
+        "image": "/blog/kontrola-pip-agencja.png"
       },
       {
-        "category": "Mercado laboral",
-        "date": "13 nov 2026",
-        "title": "Tu profesión ya no está en la lista de escasez. ¿Y tu permiso de trabajo?",
-        "excerpt": "El barómetro de profesiones para 2027 señala 14 ocupaciones con escasez, la mitad que hace tres años. Mostramos qué lista decide de verdad tu permiso de trabajo.",
-        "href": "/blog/zawody-deficytowe-2027-zezwolenie-na-prace.html",
-        "image": "/blog/zawody-deficytowe-hala-produkcyjna.webp",
-        "section": "news"
+        "original": "/blog/karta-pobytu-przyspieszenie.html",
+        "href": "/es/blog/karta-pobytu-przyspieszenie.html",
+        "section": "news",
+        "category": "Actualidad",
+        "date": "2026-11-28",
+        "title": "Tarjeta de residencia en Polonia: nuevas vías para agilizar el trámite",
+        "excerpt": "Seguimos el curso de las solicitudes de residencia en Polonia y evaluamos qué medidas pueden agilizar la obtención de la tarjeta de residencia.",
+        "image": "/og-image.png"
       },
       {
-        "category": "Tasas y poder notarial",
-        "date": "11 nov 2026",
-        "title": "Los 17 eslotis que todos olvidan. El impuesto de actos en casos de extranjeros",
-        "excerpt": "Tabla completa de tasas: 440 por residencia y trabajo, 640 por residencia permanente, 100 por la tarjeta. Quién no paga nada y cuándo el poder es gratuito.",
-        "href": "/blog/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.html",
-        "image": "/blog/og-oplata-skarbowa-cudzoziemcy.png",
-        "section": "guide"
+        "original": "/blog/zawody-deficytowe-2027-zezwolenie-na-prace.html",
+        "href": "/es/blog/zawody-deficytowe-2027-zezwolenie-na-prace.html",
+        "section": "news",
+        "category": "Actualidad",
+        "date": "2026-11-13",
+        "title": "Permiso de trabajo en 2027: ¿qué pasa si tu profesión sale de la lista de ocupaciones de difícil cobertura en Polonia?",
+        "excerpt": "El barómetro ocupacional para 2027 indica catorce ocupaciones deficitarias.",
+        "image": "/blog/og-zawody-deficytowe-2027.png"
+      },
+      {
+        "original": "/blog/dobrowolne-chorobowe-2027-cudzoziemiec-zus.html",
+        "href": "/es/blog/dobrowolne-chorobowe-2027-cudzoziemiec-zus.html",
+        "section": "guide",
+        "category": "Guía para extranjeros",
+        "date": "2026-11-11",
+        "title": "Seguro voluntario de enfermedad en 2027: ¿cuándo pueden cobrar prestaciones del ZUS los extranjeros?",
+        "excerpt": "A partir del 1 de enero de 2027, las personas que paguen voluntariamente cotizaciones por enfermedad podrán declarar una base más alta en ZUS, hasta 25.082,50 PLN por mes.",
+        "image": "/blog/og-dobrowolne-chorobowe-2027.png"
+      },
+      {
+        "original": "/blog/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.html",
+        "href": "/es/blog/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.html",
+        "section": "guide",
+        "category": "Guía para extranjeros",
+        "date": "2026-11-11",
+        "title": "¿Cuándo se pagan 17 eslotis de tasa por un poder de representación en trámites de extranjería?",
+        "excerpt": "Un extranjero que solicita una tarjeta de residencia suele recordar unos 440 PLN.",
+        "image": "/blog/og-oplata-skarbowa-cudzoziemcy.png"
+      },
+      {
+        "original": "/blog/dzien-wolny-za-swieto-w-sobote-urlop.html",
+        "href": "/es/blog/dzien-wolny-za-swieto-w-sobote-urlop.html",
+        "section": "guide",
+        "category": "Guía para extranjeros",
+        "date": "2026-11-06",
+        "title": "Día libre por el 26 de diciembre de 2026 en Polonia: plazos y vacaciones previstas",
+        "excerpt": "El 26 de diciembre de 2026 cae en sábado.",
+        "image": "/blog/wolne-za-swieta-planowanie.webp"
+      },
+      {
+        "original": "/blog/obywatelstwo-polskie-zmiany-b2-test-obywatelski.html",
+        "href": "/es/blog/obywatelstwo-polskie-zmiany-b2-test-obywatelski.html",
+        "section": "news",
+        "category": "Actualidad",
+        "date": "2026-10-30",
+        "title": "Ciudadanía polaca: cambios propuestos en los requisitos de residencia, idioma y conocimientos cívicos",
+        "excerpt": "Una estancia más larga, un nivel de polaco B2, una prueba de conocimientos sobre Polonia y una declaración de lealtad: así será el camino hacia la ciudadanía polaca, según el…",
+        "image": "/blog/og-obywatelstwo-polskie.png"
+      },
+      {
+        "original": "/blog/800-plus-cudzoziemiec-aktywnosc-zawodowa.html",
+        "href": "/es/blog/800-plus-cudzoziemiec-aktywnosc-zawodowa.html",
+        "section": "news",
+        "category": "Actualidad",
+        "date": "2026-10-29",
+        "title": "800+ para familias extranjeras: cómo interpretan los tribunales el requisito de empleo si un hijo tiene discapacidad",
+        "excerpt": "A partir del 1 de febrero de 2026, un extranjero que quiera recibir 800+ deberá estar profesionalmente activo.",
+        "image": "/blog/og-800-plus-cudzoziemcy.png"
+      },
+      {
+        "original": "/blog/300-plus-dobry-start-cudzoziemcy.html",
+        "href": "/es/blog/300-plus-dobry-start-cudzoziemcy.html",
+        "section": "guide",
+        "category": "Guía para extranjeros",
+        "date": "2026-10-17",
+        "title": "Dobry Start: ¿qué familias extranjeras pueden recibir los 300 eslotis para material escolar?",
+        "excerpt": "Un extranjero también puede solicitar el kit escolar 300+, y para ello no es necesario tener la ciudadanía polaca.",
+        "image": "/blog/og-300-plus-dobry-start.png"
+      },
+      {
+        "original": "/blog/adwokat-radca-prawny-sprawy-cudzoziemcow.html",
+        "href": "/es/blog/adwokat-radca-prawny-sprawy-cudzoziemcow.html",
+        "section": "guide",
+        "category": "Guía para extranjeros",
+        "date": "2026-10-16",
+        "title": "¿Quién puede representarte al solicitar la tarjeta de residencia en Polonia?",
+        "excerpt": "En los casos de extranjería, la respuesta depende de dónde se conozca el caso.",
+        "image": "/blog/og-adwokat-radca-prawnik.png"
+      },
+      {
+        "original": "/blog/dyrektywa-jedno-zezwolenie-2024-1233-polska.html",
+        "href": "/es/blog/dyrektywa-jedno-zezwolenie-2024-1233-polska.html",
+        "section": "news",
+        "category": "Actualidad",
+        "date": "2026-10-15",
+        "title": "Permiso único de residencia y trabajo: el retraso de Polonia y el plazo de 90 días de la directiva europea",
+        "excerpt": "La Comisión Europea ha enviado una carta de emplazamiento a Polonia por no aplicar la Directiva sobre el permiso único de residencia y trabajo.",
+        "image": "/blog/og-dyrektywa-jedno-zezwolenie.png"
+      },
+      {
+        "original": "/blog/wjazd-do-polski-srodki-finansowe-projekt-mswia.html",
+        "href": "/es/blog/wjazd-do-polski-srodki-finansowe-projekt-mswia.html",
+        "section": "news",
+        "category": "Actualidad",
+        "date": "2026-10-15",
+        "title": "Entrada en Polonia: el ministerio propone cuadruplicar los fondos mínimos exigidos",
+        "excerpt": "Un extranjero que venga a Polonia por más de cuatro días deberá llevar consigo 300 PLN por cada día de su estancia en lugar de los 75 PLN actuales.",
+        "image": "/blog/og-wjazd-srodki-finansowe.png"
+      },
+      {
+        "original": "/blog/komornik-2027-kwoty-wolne-od-potracen.html",
+        "href": "/es/blog/komornik-2027-kwoty-wolne-od-potracen.html",
+        "section": "guide",
+        "category": "Guía para extranjeros",
+        "date": "2026-10-13",
+        "title": "Embargo de salarios en Polonia en 2027: ¿qué parte del sueldo está protegida?",
+        "excerpt": "A partir del 1 de enero de 2027, el salario mínimo será de 4.950 PLN brutos y con ello aumentará el importe protegido contra el alguacil.",
+        "image": "/blog/og-komornik-2027.png"
+      },
+      {
+        "original": "/blog/wypadek-pracownika-sezonowego-w-rolnictwie-odszkodowanie.html",
+        "href": "/es/blog/wypadek-pracownika-sezonowego-w-rolnictwie-odszkodowanie.html",
+        "section": "guide",
+        "category": "Guía para extranjeros",
+        "date": "2026-10-08",
+        "title": "Trabajo agrícola de temporada en Polonia: ¿quién puede recibir una indemnización por accidente?",
+        "excerpt": "Un trabajador temporal que sufre un accidente durante la cosecha no se queda sin dinero, pero cuánto recibirá y de quién depende de una cosa: con qué contrato trabajó.",
+        "image": "/blog/og-wypadek-rolnictwo.png"
       }
     ],
     "read": "Leer el artículo",
