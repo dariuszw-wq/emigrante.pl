@@ -34,13 +34,9 @@ export function Logo({ className }: { className?: string }) {
   return (
     <a
       href="#"
-      className={cn("flex items-center gap-[10px] font-display font-extrabold text-[22px] tracking-[-0.02em]", className)}
-      aria-label="emigrante.pl"
+      className={cn("block w-[min(212px,60vw)]", className)}
     >
-      <span className="size-[34px] rounded-[10px] bg-navy grid place-items-center text-lime text-[18px]">e</span>
-      <span>
-        emigrante<span className="text-olive">.pl</span>
-      </span>
+      <img src="/emigrante-foto.svg" alt="Emigrante Europa" width="212" height="50" className="block h-auto max-w-full" />
     </a>
   );
 }

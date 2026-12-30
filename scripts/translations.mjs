@@ -7,6 +7,8 @@ const locales = {en:"en_GB", es:"es_ES", uk:"uk_UA", ru:"ru_RU"};
 const read = path => readFileSync(path,"utf8");
 const escape = s => s.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll('"',"&quot;");
 
+const logo = '<img src="/emigrante-foto.svg" alt="Emigrante Europa" width="212" height="50" style="display:block;width:212px;max-width:100%;height:auto;border-radius:0" />';
+
 export function articlePage(lang, post, body, alternates, chat) {
   const {title, href, excerpt, image} = post;
   const url = origin + href;
@@ -23,6 +25,7 @@ export function articlePage(lang, post, body, alternates, chat) {
 <title>${name}</title>
 <meta name="description" content="${description}">
 <link rel="canonical" href="${url}">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 ${alternates}
 <meta property="og:type" content="article">
 <meta property="og:url" content="${url}">
@@ -48,13 +51,14 @@ article .box h2,article .cta h2{margin-top:0}
 </style>
 </head>
 <body>
-<header><a href="/${lang}/">emigrante.pl</a><nav>${post.languages}</nav></header>
+<header><a href="/${lang}/">${logo}</a><nav>${post.languages}</nav></header>
 <main><article>
 <small>${escape(post.category)} · ${escape(post.date)}</small>
 <h1>${name}</h1>
 <img class="article-photo" width="1200" height="630" src="${image}" alt="${escape(post.imageAlt)}">
 ${body}
 </article></main>
+<footer style="border-top:1px solid #ccd5dc;margin-top:2rem;padding-top:2rem"><a href="/${lang}/">${logo}</a></footer>
 ${chat}
 </body></html>`;
 }

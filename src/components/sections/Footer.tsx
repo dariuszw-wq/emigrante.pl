@@ -1,3 +1,4 @@
+import { Logo } from "./Nav";
 import { useTranslation } from "react-i18next";
 import { LANGS, home } from "@/i18n";
 import { CONTACT, OPERATOR } from "@/data/contact";
@@ -14,9 +15,7 @@ export function Footer() {
     <footer id="kontakt" className="bg-navy text-ground">
       <div className="container-site pt-16 pb-8 grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-10">
         <div>
-          <div className="font-display font-extrabold text-[24px] tracking-[-0.02em]">
-            emigrante<span className="text-lime">.pl</span>
-          </div>
+          <Logo className="max-w-full" />
           <p className="text-[14px] leading-[1.6] opacity-75 mt-[14px] max-w-[32ch]">{t("footer.about")}</p>
           <p className="text-[13px] leading-[1.6] opacity-60 mt-3 max-w-[32ch]">
             {OPERATOR.nazwa}
