@@ -179,7 +179,8 @@
         "date": "2026-12-03",
         "title": "Kontrola PIP w agencji zatrudniającej cudzoziemców",
         "excerpt": "Kontrola PIP w agencji: dokumenty cudzoziemców, zastępstwo, odpowiedzialność i zastrzeżenia do protokołu. Poradnik dla pracodawców.",
-        "image": "/blog/kontrola-pip-agencja.png"
+        "image": "/blog/foto/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.jpg",
+        "imageAlt": "Kontrola dokumentów w agencji zatrudnienia"
       },
       {
         "original": "/blog/karta-pobytu-przyspieszenie.html",
@@ -189,7 +190,8 @@
         "date": "2026-11-28",
         "title": "Karta pobytu — nowe możliwości przyspieszenia sprawy",
         "excerpt": "Nasza kancelaria monitoruje sprawy o pobyt czasowy i pracę oraz podejmuje interwencje. Liczne wydane karty pobytu potwierdzają efekty tych działań.",
-        "image": "/og-image.png"
+        "image": "/blog/foto/karta-pobytu-przyspieszenie.jpg",
+        "imageAlt": "Kobieta odbiera kartę pobytu w urzędzie"
       },
       {
         "original": "/blog/zawody-deficytowe-2027-zezwolenie-na-prace.html",
@@ -199,7 +201,8 @@
         "date": "2026-11-13",
         "title": "Twojego zawodu nie ma już na liście deficytowych. Co z zezwoleniem na pracę?",
         "excerpt": "Barometr zawodów na 2027 r.: lista skurczyła się o połowę. Co to naprawdę zmienia dla zezwolenia na pracę i karty pobytu cudzoziemca.",
-        "image": "/blog/og-zawody-deficytowe-2027.png"
+        "image": "/blog/foto/zawody-deficytowe-2027-zezwolenie-na-prace.jpg",
+        "imageAlt": "Pracownicy w hali produkcyjnej"
       },
       {
         "original": "/blog/dobrowolne-chorobowe-2027-cudzoziemiec-zus.html",
@@ -209,7 +212,8 @@
         "date": "2026-11-11",
         "title": "Dobrowolne chorobowe 2027. Co cudzoziemiec dostanie z ZUS — i kiedy",
         "excerpt": "Dobrowolne ubezpieczenie chorobowe 2027: składka, zasiłek chorobowy i macierzyński z ZUS dla cudzoziemca na działalności i umowie zlecenia.",
-        "image": "/blog/og-dobrowolne-chorobowe-2027.png"
+        "image": "/blog/foto/dobrowolne-chorobowe-2027-cudzoziemiec-zus.jpg",
+        "imageAlt": "Kobieta przy okienku w urzędzie"
       },
       {
         "original": "/blog/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.html",
@@ -219,7 +223,8 @@
         "date": "2026-11-11",
         "title": "17 zł, o których wszyscy zapominają. Opłata skarbowa w sprawach cudzoziemców",
         "excerpt": "Opłata skarbowa w sprawach cudzoziemców: stawki za pobyt czasowy, stały i kartę pobytu, 17 zł za pełnomocnictwo i kto nie płaci wcale.",
-        "image": "/blog/og-oplata-skarbowa-cudzoziemcy.png"
+        "image": "/blog/foto/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.jpg",
+        "imageAlt": "Kolejka do okienek w urzędzie"
       },
       {
         "original": "/blog/dzien-wolny-za-swieto-w-sobote-urlop.html",
@@ -229,7 +234,8 @@
         "date": "2026-11-06",
         "title": "Wolne za 26 grudnia 2026: termin i zaplanowany urlop",
         "excerpt": "Kiedy odebrać wolne za 26 grudnia 2026 r.? Wyjaśniamy terminy, rozliczenie urlopu, zwolnienie lekarskie i zasady dotyczące 28 grudnia.",
-        "image": "/blog/wolne-za-swieta-planowanie.webp"
+        "image": "/blog/foto/dzien-wolny-za-swieto-w-sobote-urlop.jpg",
+        "imageAlt": "Otwarty kalendarz przy zimowym oknie"
       },
       {
         "original": "/blog/obywatelstwo-polskie-zmiany-b2-test-obywatelski.html",
@@ -239,7 +245,8 @@
         "date": "2026-10-30",
         "title": "Polski paszport pod nowymi warunkami. Co rząd szykuje dla cudzoziemców",
         "excerpt": "Uznanie za obywatela polskiego: co obowiązuje dziś, co zapowiada projekt UD491 (B2, test obywatelski) i jak przygotować się do wniosku.",
-        "image": "/blog/og-obywatelstwo-polskie.png"
+        "image": "/blog/foto/obywatelstwo-polskie-zmiany-b2-test-obywatelski.jpg",
+        "imageAlt": "Mężczyzna rozmawia z urzędniczką przy stanowisku obsługi"
       },
       {
         "original": "/blog/800-plus-cudzoziemiec-aktywnosc-zawodowa.html",
@@ -249,7 +256,8 @@
         "date": "2026-10-29",
         "title": "ZUS odmówił 800+ na zdrowe dzieci. Sądy: tak czytać przepisu nie można",
         "excerpt": "Warunek aktywności zawodowej przy 800+ dla cudzoziemców: kogo dotyczy, trzy ustawowe wyjątki i wyroki WSA korzystne dla rodziców.",
-        "image": "/blog/og-800-plus-cudzoziemcy.png"
+        "image": "/blog/foto/800-plus-cudzoziemiec-aktywnosc-zawodowa.jpg",
+        "imageAlt": "Matka z dokumentami przy stole z synem"
       },
       {
         "original": "/blog/300-plus-dobry-start-cudzoziemcy.html",
@@ -259,7 +267,8 @@
         "date": "2026-10-17",
         "title": "300 zł na dziecko z ZUS. Komu z cudzoziemców przysługuje wyprawka Dobry Start",
         "excerpt": "Wyprawka 300+ dla cudzoziemców: karta pobytu z dostępem do rynku pracy, warunek legalnej pracy i wniosek do ZUS do 30 listopada.",
-        "image": "/blog/og-300-plus-dobry-start.png"
+        "image": "/blog/foto/300-plus-dobry-start-cudzoziemcy.jpg",
+        "imageAlt": "Matka i syn szykują wyprawkę szkolną"
       },
       {
         "original": "/blog/adwokat-radca-prawny-sprawy-cudzoziemcow.html",
@@ -269,7 +278,8 @@
         "date": "2026-10-16",
         "title": "Adwokat, radca prawny czy prawnik? Kogo wybrać do sprawy o kartę pobytu",
         "excerpt": "Karta pobytu i zezwolenie na pracę: u wojewody pełnomocnikiem może być każdy, w sądzie tylko adwokat lub radca. Sprawdź, kogo wybrać i kiedy.",
-        "image": "/blog/og-adwokat-radca-prawnik.png"
+        "image": "/blog/foto/adwokat-radca-prawny-sprawy-cudzoziemcow.jpg",
+        "imageAlt": "Dwaj prawnicy w kancelarii"
       },
       {
         "original": "/blog/dyrektywa-jedno-zezwolenie-2024-1233-polska.html",
@@ -279,7 +289,8 @@
         "date": "2026-10-15",
         "title": "Unijne 90 dni kontra polskie realia. Polska spóźniona z dyrektywą o jednym zezwoleniu",
         "excerpt": "Komisja wezwała Polskę za brak wdrożenia dyrektywy 2024/1233. Co zmienia: 90 dni na decyzję, wniosek z zagranicy, 3 miesiące ochrony po utracie pracy.",
-        "image": "/blog/og-dyrektywa-jedno-zezwolenie.png"
+        "image": "/blog/foto/dyrektywa-jedno-zezwolenie-2024-1233-polska.jpg",
+        "imageAlt": "Pracownik omawia dokumenty z kadrową na tle flagi UE"
       },
       {
         "original": "/blog/wjazd-do-polski-srodki-finansowe-projekt-mswia.html",
@@ -289,7 +300,8 @@
         "date": "2026-10-15",
         "title": "Cztery razy więcej pieniędzy na wjazd do Polski. MSWiA pokazało projekt",
         "excerpt": "MSWiA chce podnieść środki wymagane przy wjeździe do Polski: 1000 zł do 4 dni, 300 zł na dzień, 2020 zł dla studentów. Co to zmienia w praktyce.",
-        "image": "/blog/og-wjazd-srodki-finansowe.png"
+        "image": "/blog/foto/wjazd-do-polski-srodki-finansowe-projekt-mswia.jpg",
+        "imageAlt": "Kontrola paszportowa na lotnisku"
       },
       {
         "original": "/blog/komornik-2027-kwoty-wolne-od-potracen.html",
@@ -299,7 +311,8 @@
         "date": "2026-10-13",
         "title": "Ile komornik zabierze z pensji w 2027 r. Kwoty wolne od potrąceń",
         "excerpt": "Płaca minimalna 4950 zł brutto, kwota wolna od potrąceń 3703,93 zł netto. Ile zostaje przy umowie o pracę, zleceniu, części etatu i na koncie bankowym.",
-        "image": "/blog/og-komornik-2027.png"
+        "image": "/blog/foto/komornik-2027-kwoty-wolne-od-potracen.jpg",
+        "imageAlt": "Mężczyzna sprawdza wynagrodzenie z kalkulatorem przy stole"
       },
       {
         "original": "/blog/wypadek-pracownika-sezonowego-w-rolnictwie-odszkodowanie.html",
@@ -309,7 +322,8 @@
         "date": "2026-10-08",
         "title": "Wypadek pracownika sezonowego w rolnictwie. Komu i jakie odszkodowanie się należy",
         "excerpt": "Pomocnik przy zbiorach, zlecenie, umowa o pracę, praca bez umowy — gdzie zgłosić wypadek, jakie świadczenia z KRUS i ZUS i czy obywatelstwo ma znaczenie.",
-        "image": "/blog/og-wypadek-rolnictwo.png"
+        "image": "/blog/foto/wypadek-pracownika-sezonowego-w-rolnictwie-odszkodowanie.jpg",
+        "imageAlt": "Bandażowanie nadgarstka pracownika podczas zbioru jabłek"
       }
     ],
     "read": "Czytaj artykuł",

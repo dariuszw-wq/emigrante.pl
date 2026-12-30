@@ -51,3 +51,7 @@ Zgłoszenia trafiają do wspólnego arkusza Google z polem `site = emigrante.pl`
 - Podstrony (oferty, blog, case studies, polityka prywatności, regulamin) — dziś linki prowadzą do kotwic.
   Po dodaniu polityki prywatności dopisać jej adresy do konfiguracji czatu (`PRC_CZAT.polityka`), żeby
   pojawił się checkbox zgody RODO.
+
+## Fotografie artykułów
+Do każdego artykułu dobierz realistyczne zdjęcie w stylu reportażowym, z naturalnym światłem i sceną odpowiadającą tematowi. Użyj tego samego pliku we wszystkich wersjach językowych i umieść na zdjęciu czytelną informację o wykorzystaniu SI.
+Na fotografiach artykułów umieszczaj w prawym dolnym rogu zatwierdzone logo Emigrante Europa z limonkową literą „e” i dwunastoma złotymi gwiazdami z pliku public/emigrante-foto.svg.

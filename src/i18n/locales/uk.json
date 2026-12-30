@@ -179,7 +179,8 @@
         "date": "2026-12-03",
         "title": "Як підготуватися до перевірки PIP в агенції, що працевлаштовує іноземців",
         "excerpt": "Інспектор приходить до агентства, відповідальний за легалізацію праці у відпустці, а документи зберігаються у зовнішньому офісі.",
-        "image": "/blog/kontrola-pip-agencja.png"
+        "image": "/blog/foto/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.jpg",
+        "imageAlt": "Перевірка документів в агенції зайнятості"
       },
       {
         "original": "/blog/karta-pobytu-przyspieszenie.html",
@@ -189,7 +190,8 @@
         "date": "2026-11-28",
         "title": "Карта побиту в Польщі: нові можливості прискорити розгляд справи",
         "excerpt": "Ми стежимо за перебігом справ про дозвіл на проживання в Польщі та оцінюємо, які дії можуть допомогти швидше отримати карту побиту.",
-        "image": "/og-image.png"
+        "image": "/blog/foto/karta-pobytu-przyspieszenie.jpg",
+        "imageAlt": "Жінка отримує карту побиту"
       },
       {
         "original": "/blog/zawody-deficytowe-2027-zezwolenie-na-prace.html",
@@ -199,7 +201,8 @@
         "date": "2026-11-13",
         "title": "Дозвіл на роботу у 2027 році: що робити, якщо професію виключили з переліку дефіцитних?",
         "excerpt": "Професійний барометр за 2027 рік вказує на чотирнадцять дефіцитних професій.",
-        "image": "/blog/og-zawody-deficytowe-2027.png"
+        "image": "/blog/foto/zawody-deficytowe-2027-zezwolenie-na-prace.jpg",
+        "imageAlt": "Працівники у виробничому цеху"
       },
       {
         "original": "/blog/dobrowolne-chorobowe-2027-cudzoziemiec-zus.html",
@@ -209,7 +212,8 @@
         "date": "2026-11-11",
         "title": "Добровільне страхування на випадок хвороби у 2027 році: коли іноземець має право на виплати від ZUS?",
         "excerpt": "З 1 січня 2027 року особи, які добровільно сплачують внески у зв’язку з хворобою, зможуть задекларувати вищу базу в ZUS – до 25 082,50 злотих на місяць.",
-        "image": "/blog/og-dobrowolne-chorobowe-2027.png"
+        "image": "/blog/foto/dobrowolne-chorobowe-2027-cudzoziemiec-zus.jpg",
+        "imageAlt": "Жінка біля віконця в установі"
       },
       {
         "original": "/blog/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.html",
@@ -219,7 +223,8 @@
         "date": "2026-11-11",
         "title": "Коли потрібно сплатити 17 злотих гербового збору за довіреність у справі іноземця?",
         "excerpt": "Іноземець, який подає заяву на дозвіл на проживання, зазвичай пам’ятає близько 440 злотих.",
-        "image": "/blog/og-oplata-skarbowa-cudzoziemcy.png"
+        "image": "/blog/foto/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.jpg",
+        "imageAlt": "Черга в державній установі"
       },
       {
         "original": "/blog/dzien-wolny-za-swieto-w-sobote-urlop.html",
@@ -229,7 +234,8 @@
         "date": "2026-11-06",
         "title": "Вихідний за 26 грудня 2026 року в Польщі: строки та запланована відпустка",
         "excerpt": "26 грудня 2026 року припадає на суботу.",
-        "image": "/blog/wolne-za-swieta-planowanie.webp"
+        "image": "/blog/foto/dzien-wolny-za-swieto-w-sobote-urlop.jpg",
+        "imageAlt": "Розгорнутий щоденник біля засніженого вікна"
       },
       {
         "original": "/blog/obywatelstwo-polskie-zmiany-b2-test-obywatelski.html",
@@ -239,7 +245,8 @@
         "date": "2026-10-30",
         "title": "Громадянство Польщі: запропоновані зміни до вимог щодо проживання, мови та знань про країну",
         "excerpt": "Тривале перебування, польська на рівні В2, перевірка знань про Польщу та декларація вірності – так виглядатиме шлях до польського громадянства, повідомляє Міністерство внутрішніх справ…",
-        "image": "/blog/og-obywatelstwo-polskie.png"
+        "image": "/blog/foto/obywatelstwo-polskie-zmiany-b2-test-obywatelski.jpg",
+        "imageAlt": "Чоловік розмовляє з працівницею установи"
       },
       {
         "original": "/blog/800-plus-cudzoziemiec-aktywnosc-zawodowa.html",
@@ -249,7 +256,8 @@
         "date": "2026-10-29",
         "title": "800+ для іноземців: як суди тлумачать вимогу щодо зайнятості батьків дітей з інвалідністю",
         "excerpt": "З 1 лютого 2026 року іноземець, який хоче отримати 800+, має бути професійно активним.",
-        "image": "/blog/og-800-plus-cudzoziemcy.png"
+        "image": "/blog/foto/800-plus-cudzoziemiec-aktywnosc-zawodowa.jpg",
+        "imageAlt": "Мати переглядає документи поруч із сином"
       },
       {
         "original": "/blog/300-plus-dobry-start-cudzoziemcy.html",
@@ -259,7 +267,8 @@
         "date": "2026-10-17",
         "title": "Dobry Start: хто з іноземців може отримати 300 злотих на підготовку дитини до школи?",
         "excerpt": "Іноземець також може претендувати на шкільний комплект 300+ – і для цього йому не обов’язково мати польське громадянство.",
-        "image": "/blog/og-300-plus-dobry-start.png"
+        "image": "/blog/foto/300-plus-dobry-start-cudzoziemcy.jpg",
+        "imageAlt": "Мати із сином готують шкільне приладдя"
       },
       {
         "original": "/blog/adwokat-radca-prawny-sprawy-cudzoziemcow.html",
@@ -269,7 +278,8 @@
         "date": "2026-10-16",
         "title": "Кому довірити ведення справи про карту побиту в Польщі?",
         "excerpt": "У справах іноземців відповідь залежить від того, де розглядається справа.",
-        "image": "/blog/og-adwokat-radca-prawnik.png"
+        "image": "/blog/foto/adwokat-radca-prawny-sprawy-cudzoziemcow.jpg",
+        "imageAlt": "Двоє юристів у кабінеті"
       },
       {
         "original": "/blog/dyrektywa-jedno-zezwolenie-2024-1233-polska.html",
@@ -279,7 +289,8 @@
         "date": "2026-10-15",
         "title": "Єдиний дозвіл на проживання та роботу: чому Польща запізнюється з упровадженням 90-денного строку ЄС",
         "excerpt": "Європейська комісія надіслала Польщі офіційне повідомлення про невиконання Директиви про єдиний дозвіл на проживання та роботу.",
-        "image": "/blog/og-dyrektywa-jedno-zezwolenie.png"
+        "image": "/blog/foto/dyrektywa-jedno-zezwolenie-2024-1233-polska.jpg",
+        "imageAlt": "Працівник і кадровиця переглядають документи на тлі прапора ЄС"
       },
       {
         "original": "/blog/wjazd-do-polski-srodki-finansowe-projekt-mswia.html",
@@ -289,7 +300,8 @@
         "date": "2026-10-15",
         "title": "В’їзд до Польщі: міністерство пропонує вчетверо підвищити мінімальну суму коштів",
         "excerpt": "Іноземець, який приїжджає до Польщі на термін більше чотирьох днів, повинен мати при собі 300 злотих за кожен день перебування замість нинішніх 75 злотих.",
-        "image": "/blog/og-wjazd-srodki-finansowe.png"
+        "image": "/blog/foto/wjazd-do-polski-srodki-finansowe-projekt-mswia.jpg",
+        "imageAlt": "Паспортний контроль в аеропорту"
       },
       {
         "original": "/blog/komornik-2027-kwoty-wolne-od-potracen.html",
@@ -299,7 +311,8 @@
         "date": "2026-10-13",
         "title": "Стягнення із зарплати в Польщі у 2027 році: які суми захищені від відрахувань?",
         "excerpt": "З 1 січня 2027 року мінімальна заробітна плата становитиме 4950 злотих брутто, разом із цим зростає і сума, захищена від пристава.",
-        "image": "/blog/og-komornik-2027.png"
+        "image": "/blog/foto/komornik-2027-kwoty-wolne-od-potracen.jpg",
+        "imageAlt": "Чоловік перевіряє зарплату за допомогою калькулятора"
       },
       {
         "original": "/blog/wypadek-pracownika-sezonowego-w-rolnictwie-odszkodowanie.html",
@@ -309,7 +322,8 @@
         "date": "2026-10-08",
         "title": "Сезонна робота в сільському господарстві Польщі: хто має право на компенсацію після нещасного випадку?",
         "excerpt": "Сезонник, з яким трапився нещасний випадок на збиранні врожаю, без грошей не залишається – але скільки він отримає і від кого, залежить від одного: за яким договором він працював.",
-        "image": "/blog/og-wypadek-rolnictwo.png"
+        "image": "/blog/foto/wypadek-pracownika-sezonowego-w-rolnictwie-odszkodowanie.jpg",
+        "imageAlt": "Працівникові перев’язують зап’ясток під час збору яблук"
       }
     ],
     "read": "Читати статтю",

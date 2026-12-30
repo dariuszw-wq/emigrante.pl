@@ -179,7 +179,8 @@
         "date": "2026-12-03",
         "title": "Cómo preparar una inspección de la PIP en una agencia que contrata a extranjeros",
         "excerpt": "El inspector llega a la agencia, el responsable de la legalización laboral está de vacaciones y los documentos son almacenados en una oficina externa.",
-        "image": "/blog/kontrola-pip-agencja.png"
+        "image": "/blog/foto/kontrola-pip-agencja-zatrudnienia-cudzoziemcy.jpg",
+        "imageAlt": "Revisión de documentos en una agencia de empleo"
       },
       {
         "original": "/blog/karta-pobytu-przyspieszenie.html",
@@ -189,7 +190,8 @@
         "date": "2026-11-28",
         "title": "Tarjeta de residencia en Polonia: nuevas vías para agilizar el trámite",
         "excerpt": "Seguimos el curso de las solicitudes de residencia en Polonia y evaluamos qué medidas pueden agilizar la obtención de la tarjeta de residencia.",
-        "image": "/og-image.png"
+        "image": "/blog/foto/karta-pobytu-przyspieszenie.jpg",
+        "imageAlt": "Mujer recogiendo su tarjeta de residencia"
       },
       {
         "original": "/blog/zawody-deficytowe-2027-zezwolenie-na-prace.html",
@@ -199,7 +201,8 @@
         "date": "2026-11-13",
         "title": "Permiso de trabajo en 2027: ¿qué pasa si tu profesión sale de la lista de ocupaciones de difícil cobertura en Polonia?",
         "excerpt": "El barómetro ocupacional para 2027 indica catorce ocupaciones deficitarias.",
-        "image": "/blog/og-zawody-deficytowe-2027.png"
+        "image": "/blog/foto/zawody-deficytowe-2027-zezwolenie-na-prace.jpg",
+        "imageAlt": "Trabajadores en una nave industrial"
       },
       {
         "original": "/blog/dobrowolne-chorobowe-2027-cudzoziemiec-zus.html",
@@ -209,7 +212,8 @@
         "date": "2026-11-11",
         "title": "Seguro voluntario de enfermedad en 2027: ¿cuándo pueden cobrar prestaciones del ZUS los extranjeros?",
         "excerpt": "A partir del 1 de enero de 2027, las personas que paguen voluntariamente cotizaciones por enfermedad podrán declarar una base más alta en ZUS, hasta 25.082,50 PLN por mes.",
-        "image": "/blog/og-dobrowolne-chorobowe-2027.png"
+        "image": "/blog/foto/dobrowolne-chorobowe-2027-cudzoziemiec-zus.jpg",
+        "imageAlt": "Mujer en una ventanilla de atención al público"
       },
       {
         "original": "/blog/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.html",
@@ -219,7 +223,8 @@
         "date": "2026-11-11",
         "title": "¿Cuándo se pagan 17 eslotis de tasa por un poder de representación en trámites de extranjería?",
         "excerpt": "Un extranjero que solicita una tarjeta de residencia suele recordar unos 440 PLN.",
-        "image": "/blog/og-oplata-skarbowa-cudzoziemcy.png"
+        "image": "/blog/foto/oplata-skarbowa-cudzoziemcy-pelnomocnictwo.jpg",
+        "imageAlt": "Cola en una oficina pública"
       },
       {
         "original": "/blog/dzien-wolny-za-swieto-w-sobote-urlop.html",
@@ -229,7 +234,8 @@
         "date": "2026-11-06",
         "title": "Día libre por el 26 de diciembre de 2026 en Polonia: plazos y vacaciones previstas",
         "excerpt": "El 26 de diciembre de 2026 cae en sábado.",
-        "image": "/blog/wolne-za-swieta-planowanie.webp"
+        "image": "/blog/foto/dzien-wolny-za-swieto-w-sobote-urlop.jpg",
+        "imageAlt": "Agenda abierta junto a una ventana con nieve"
       },
       {
         "original": "/blog/obywatelstwo-polskie-zmiany-b2-test-obywatelski.html",
@@ -239,7 +245,8 @@
         "date": "2026-10-30",
         "title": "Ciudadanía polaca: cambios propuestos en los requisitos de residencia, idioma y conocimientos cívicos",
         "excerpt": "Una estancia más larga, un nivel de polaco B2, una prueba de conocimientos sobre Polonia y una declaración de lealtad: así será el camino hacia la ciudadanía polaca, según el…",
-        "image": "/blog/og-obywatelstwo-polskie.png"
+        "image": "/blog/foto/obywatelstwo-polskie-zmiany-b2-test-obywatelski.jpg",
+        "imageAlt": "Hombre hablando con una funcionaria en la ventanilla"
       },
       {
         "original": "/blog/800-plus-cudzoziemiec-aktywnosc-zawodowa.html",
@@ -249,7 +256,8 @@
         "date": "2026-10-29",
         "title": "800+ para familias extranjeras: cómo interpretan los tribunales el requisito de empleo si un hijo tiene discapacidad",
         "excerpt": "A partir del 1 de febrero de 2026, un extranjero que quiera recibir 800+ deberá estar profesionalmente activo.",
-        "image": "/blog/og-800-plus-cudzoziemcy.png"
+        "image": "/blog/foto/800-plus-cudzoziemiec-aktywnosc-zawodowa.jpg",
+        "imageAlt": "Madre revisando documentos junto a su hijo"
       },
       {
         "original": "/blog/300-plus-dobry-start-cudzoziemcy.html",
@@ -259,7 +267,8 @@
         "date": "2026-10-17",
         "title": "Dobry Start: ¿qué familias extranjeras pueden recibir los 300 eslotis para material escolar?",
         "excerpt": "Un extranjero también puede solicitar el kit escolar 300+, y para ello no es necesario tener la ciudadanía polaca.",
-        "image": "/blog/og-300-plus-dobry-start.png"
+        "image": "/blog/foto/300-plus-dobry-start-cudzoziemcy.jpg",
+        "imageAlt": "Madre e hijo preparan el material escolar"
       },
       {
         "original": "/blog/adwokat-radca-prawny-sprawy-cudzoziemcow.html",
@@ -269,7 +278,8 @@
         "date": "2026-10-16",
         "title": "¿Quién puede representarte al solicitar la tarjeta de residencia en Polonia?",
         "excerpt": "En los casos de extranjería, la respuesta depende de dónde se conozca el caso.",
-        "image": "/blog/og-adwokat-radca-prawnik.png"
+        "image": "/blog/foto/adwokat-radca-prawny-sprawy-cudzoziemcow.jpg",
+        "imageAlt": "Dos juristas en un despacho"
       },
       {
         "original": "/blog/dyrektywa-jedno-zezwolenie-2024-1233-polska.html",
@@ -279,7 +289,8 @@
         "date": "2026-10-15",
         "title": "Permiso único de residencia y trabajo: el retraso de Polonia y el plazo de 90 días de la directiva europea",
         "excerpt": "La Comisión Europea ha enviado una carta de emplazamiento a Polonia por no aplicar la Directiva sobre el permiso único de residencia y trabajo.",
-        "image": "/blog/og-dyrektywa-jedno-zezwolenie.png"
+        "image": "/blog/foto/dyrektywa-jedno-zezwolenie-2024-1233-polska.jpg",
+        "imageAlt": "Trabajador y especialista de personal revisan documentos junto a la bandera de la UE"
       },
       {
         "original": "/blog/wjazd-do-polski-srodki-finansowe-projekt-mswia.html",
@@ -289,7 +300,8 @@
         "date": "2026-10-15",
         "title": "Entrada en Polonia: el ministerio propone cuadruplicar los fondos mínimos exigidos",
         "excerpt": "Un extranjero que venga a Polonia por más de cuatro días deberá llevar consigo 300 PLN por cada día de su estancia en lugar de los 75 PLN actuales.",
-        "image": "/blog/og-wjazd-srodki-finansowe.png"
+        "image": "/blog/foto/wjazd-do-polski-srodki-finansowe-projekt-mswia.jpg",
+        "imageAlt": "Control de pasaportes en el aeropuerto"
       },
       {
         "original": "/blog/komornik-2027-kwoty-wolne-od-potracen.html",
@@ -299,7 +311,8 @@
         "date": "2026-10-13",
         "title": "Embargo de salarios en Polonia en 2027: ¿qué parte del sueldo está protegida?",
         "excerpt": "A partir del 1 de enero de 2027, el salario mínimo será de 4.950 PLN brutos y con ello aumentará el importe protegido contra el alguacil.",
-        "image": "/blog/og-komornik-2027.png"
+        "image": "/blog/foto/komornik-2027-kwoty-wolne-od-potracen.jpg",
+        "imageAlt": "Hombre revisando su nómina con una calculadora en la mesa"
       },
       {
         "original": "/blog/wypadek-pracownika-sezonowego-w-rolnictwie-odszkodowanie.html",
@@ -309,7 +322,8 @@
         "date": "2026-10-08",
         "title": "Trabajo agrícola de temporada en Polonia: ¿quién puede recibir una indemnización por accidente?",
         "excerpt": "Un trabajador temporal que sufre un accidente durante la cosecha no se queda sin dinero, pero cuánto recibirá y de quién depende de una cosa: con qué contrato trabajó.",
-        "image": "/blog/og-wypadek-rolnictwo.png"
+        "image": "/blog/foto/wypadek-pracownika-sezonowego-w-rolnictwie-odszkodowanie.jpg",
+        "imageAlt": "Trabajador con la muñeca vendada durante la cosecha de manzanas"
       }
     ],
     "read": "Leer el artículo",

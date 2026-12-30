@@ -52,6 +52,7 @@ article .box h2,article .cta h2{margin-top:0}
 <main><article>
 <small>${escape(post.category)} · ${escape(post.date)}</small>
 <h1>${name}</h1>
+<img class="article-photo" width="1200" height="630" src="${image}" alt="${escape(post.imageAlt)}">
 ${body}
 </article></main>
 ${chat}
@@ -70,6 +71,8 @@ export function generateTranslations() {
     const data = JSON.parse(read("src/i18n/locales/"+lang+".json"));
     for (const post of data.blog.items) {
       const {href, original, title} = post;
+      if (!post.imageAlt || post.image !== catalog.get(original)?.image)
+        throw Error("Brak opisu albo zdjęcie inne niż w oryginale: "+href);
       if (!catalog.has(original) || title === catalog.get(original).title || post.section !== catalog.get(original).section)
         throw Error("Brak odpowiednika lub tłumaczenia tytułu: "+href);
       if (!/^\/blog\/[a-z0-9-]+\.html$/.test(original) || !existsSync("public"+original)
@@ -94,6 +97,8 @@ export function generateTranslations() {
     const alternates = [...paths,["x-default",original]].map(([l,path]) =>
       `<link rel="alternate" hreflang="${l}" href="${origin + path}">`).join("\n");
     const source = "dist"+original;
+    if (!read(source).includes('src="'+catalog.get(original).image+'"'))
+      throw Error("Brak wspólnego zdjęcia w artykule: "+original);
     const languages = lang => paths.map(([l,path]) =>
       `<a lang="${l}" hreflang="${l}" href="${path}"${lang===l?' aria-current="page"':''}>${l.toUpperCase()}</a>`).join(" · ");
     writeFileSync(source,read(source).replace("</head>",alternates+"\n</head>")
